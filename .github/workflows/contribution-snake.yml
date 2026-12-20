@@ -1,0 +1,34 @@
+name: "Stark Contribution Snake"
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+    paths:
+      - ".github/workflows/contribution-snake.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  generate-snake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Generate Arc-Reactor Contribution Snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/stark-snake.svg?palette=github-dark&color_snake=#00E5FF&color_dots=#161B22,#0A3D5C,#0077B6,#00B4D8,#D4AF37
+
+      - name: Push updated snake SVG
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore(jarvis): update Arc-Reactor contribution snake"
+          file_pattern: "assets/stark-snake.svg"

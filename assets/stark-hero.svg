@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="100%" role="img" aria-label="Ansh Tiwari - Mark LXXXV Stark HUD">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B13"/>
+      <stop offset="55%" stop-color="#0B1220"/>
+      <stop offset="100%" stop-color="#150910"/>
+    </linearGradient>
+    <radialGradient id="arcGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#00A3FF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="50%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+    <linearGradient id="armorGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#B91C1C"/>
+      <stop offset="100%" stop-color="#580808"/>
+    </linearGradient>
+    <pattern id="hudGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#00E5FF" stroke-width="0.4" stroke-opacity="0.09"/>
+    </pattern>
+    <style>
+      .mono { font-family: "JetBrains Mono", "Cascadia Code", Consolas, "SFMono-Regular", monospace; }
+      .sans { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
+      .rot-cw { transform-origin: 150px 150px; animation: spinCW 22s linear infinite; }
+      .rot-ccw { transform-origin: 150px 150px; animation: spinCCW 16s linear infinite; }
+      .pulse { animation: reactorPulse 2.8s ease-in-out infinite; }
+      .blink { animation: statusBlink 1.8s ease-in-out infinite; }
+      .scan { animation: scanSweep 5.5s ease-in-out infinite; }
+      @keyframes spinCW { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes spinCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+      @keyframes reactorPulse { 0%,100% { opacity: 0.72; } 50% { opacity: 1; } }
+      @keyframes statusBlink { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
+      @keyframes scanSweep { 0%,100% { opacity: 0.12; } 50% { opacity: 0.38; } }
+    </style>
+  </defs>
+
+  <!-- Chassis Background -->
+  <rect x="2" y="2" width="996" height="296" rx="16" fill="url(#bgGrad)" stroke="#1E293B" stroke-width="2"/>
+  <rect x="10" y="10" width="980" height="280" rx="12" fill="url(#hudGrid)"/>
+
+  <!-- Mark LXXXV Armor Corner Accents -->
+  <path d="M 16 42 L 16 16 L 56 16" fill="none" stroke="#D4AF37" stroke-width="2.5"/>
+  <path d="M 944 16 L 984 16 L 984 42" fill="none" stroke="#D4AF37" stroke-width="2.5"/>
+  <path d="M 16 258 L 16 284 L 56 284" fill="none" stroke="#AA0505" stroke-width="2.5"/>
+  <path d="M 944 284 L 984 284 L 984 258" fill="none" stroke="#AA0505" stroke-width="2.5"/>
+  <line x1="295" y1="30" x2="295" y2="270" stroke="#00E5FF" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="4 6"/>
+
+  <!-- Left Wing: Iconic Iron Man Mark LXXXV Helmet + Pulsing Chest Arc Reactor -->
+  <circle cx="150" cy="150" r="126" fill="url(#arcGlow)" class="pulse"/>
+
+  <!-- Outer Rotating Holographic Targeting Rings -->
+  <g class="rot-cw">
+    <circle cx="150" cy="150" r="108" fill="none" stroke="#00E5FF" stroke-width="1.3" stroke-opacity="0.48" stroke-dasharray="32 10 6 10"/>
+    <circle cx="150" cy="150" r="97" fill="none" stroke="#D4AF37" stroke-width="1.1" stroke-opacity="0.62" stroke-dasharray="14 22"/>
+  </g>
+  <g class="rot-ccw">
+    <circle cx="150" cy="150" r="85" fill="none" stroke="#00E5FF" stroke-width="1.8" stroke-opacity="0.35" stroke-dasharray="18 14"/>
+  </g>
+
+  <!-- Stylized Mark LXXXV Crimson & Gold Helmet Bust -->
+  <!-- Armor Collar / Shoulders -->
+  <path d="M 88 228 L 112 192 L 188 192 L 212 228 L 194 244 L 106 244 Z"
+        fill="url(#armorGrad)" fill-opacity="0.55" stroke="#D4AF37" stroke-opacity="0.65" stroke-width="1.4"/>
+  <!-- Outer Helmet Crimson Shell -->
+  <path d="M 110 72 L 128 54 L 172 54 L 190 72 L 196 122 L 182 174 L 166 190 L 134 190 L 118 174 L 104 122 Z"
+        fill="url(#armorGrad)" stroke="#FDE68A" stroke-opacity="0.82" stroke-width="1.6"/>
+  <!-- Signature Gold Faceplate Mask -->
+  <path d="M 125 68 L 138 68 L 142 84 L 158 84 L 162 68 L 175 68 L 182 114 L 174 146 L 164 150 L 161 178 L 139 178 L 136 150 L 126 146 L 118 114 Z"
+        fill="url(#goldGrad)" fill-opacity="0.9" stroke="#451A03" stroke-width="1.2"/>
+  <!-- Jaw Chin / Mouth Vent Detail -->
+  <line x1="142" y1="162" x2="158" y2="162" stroke="#451A03" stroke-width="2" stroke-linecap="round"/>
+  <!-- Glowing Arc-Cyan Optical Eyes -->
+  <polygon points="122,107 145,114 141,121 124,115" fill="#0B1324" stroke="#00E5FF" stroke-width="1"/>
+  <polygon points="124,109 143,114.5 140,119.5 125,114" fill="#00E5FF" class="pulse"/>
+  <polygon points="178,107 155,114 159,121 176,115" fill="#0B1324" stroke="#00E5FF" stroke-width="1"/>
+  <polygon points="176,109 157,114.5 160,119.5 175,114" fill="#00E5FF" class="pulse"/>
+
+  <!-- Mini Chest Arc Reactor Emblem at Collar (Cleanly Framed, Zero Overlap with Eyes) -->
+  <circle cx="150" cy="216" r="21" fill="#061220" stroke="#D4AF37" stroke-width="1.8"/>
+  <polygon points="150,201 163,225 137,225" fill="#07192D" stroke="#00E5FF" stroke-width="2.2" class="pulse"/>
+  <circle cx="150" cy="217" r="4.5" fill="#E0F7FA" class="pulse"/>
+
+  <!-- Right Wing: J.A.R.V.I.S. Telemetry Header & Name -->
+  <rect x="322" y="28" width="335" height="24" rx="5" fill="#00E5FF" fill-opacity="0.09" stroke="#00E5FF" stroke-opacity="0.4"/>
+  <circle cx="337" cy="40" r="4" fill="#00E5FF" class="blink"/>
+  <text x="348" y="44" class="mono" font-size="11.5" font-weight="700" fill="#7DD3FC" letter-spacing="1.2">J.A.R.V.I.S. HUD // SYSTEM ONLINE</text>
+
+  <text x="965" y="44" text-anchor="end" class="mono" font-size="10.5" fill="#94A3B8">AUTO-SYNC: 2026-12-20 14:31 UTC</text>
+
+  <text x="322" y="106" class="sans" font-size="44" font-weight="800" fill="url(#goldGrad)" letter-spacing="2">ANSH TIWARI</text>
+  <rect x="322" y="118" width="643" height="2" fill="#00E5FF" fill-opacity="0.35" class="scan"/>
+
+  <text x="322" y="144" class="mono" font-size="14.5" font-weight="700" fill="#00E5FF" letter-spacing="1.1">AI SYSTEMS &amp; FULL-STACK ENGINEER  //  MARK LXXXV BUILD</text>
+  <text x="322" y="168" class="sans" font-size="14" fill="#CBD5E1">Autonomous AI Agents · Event-Driven RAG · Scalable TypeScript &amp; Python MVPs · B.Tech CSE '28</text>
+  <text x="322" y="189" class="sans" font-size="12.5" fill="#94A3B8">Oracle Certified in Agentic AI  |  100xDevs Web Dev + DevOps  |  Open to Client Sprints &amp; '28 Internships</text>
+
+  <!-- Bottom 4 HUD KPI Cards -->
+  <g transform="translate(322, 210)">
+    <rect x="0" y="0" width="150" height="60" rx="8" fill="#0B1324" stroke="#00E5FF" stroke-opacity="0.38"/>
+    <text x="14" y="21" class="mono" font-size="10" fill="#7DD3FC" letter-spacing="0.8">1Y CONTRIBUTIONS</text>
+    <text x="14" y="47" class="mono" font-size="22" font-weight="800" fill="#F8FAFC">594</text>
+
+    <rect x="164" y="0" width="150" height="60" rx="8" fill="#0B1324" stroke="#D4AF37" stroke-opacity="0.45"/>
+    <text x="178" y="21" class="mono" font-size="10" fill="#FDE68A" letter-spacing="0.8">PUBLIC SYSTEMS</text>
+    <text x="178" y="47" class="mono" font-size="22" font-weight="800" fill="#F8FAFC">50</text>
+
+    <rect x="328" y="0" width="150" height="60" rx="8" fill="#0B1324" stroke="#00E5FF" stroke-opacity="0.38"/>
+    <text x="342" y="21" class="mono" font-size="10" fill="#7DD3FC" letter-spacing="0.8">LEETCODE SOLVED</text>
+    <text x="342" y="47" class="mono" font-size="22" font-weight="800" fill="#F8FAFC">31</text>
+
+    <rect x="492" y="0" width="151" height="60" rx="8" fill="#1A0B12" stroke="#EF4444" stroke-opacity="0.5"/>
+    <text x="506" y="21" class="mono" font-size="10" fill="#FCA5A5" letter-spacing="0.8">MISSION STATUS</text>
+    <text x="506" y="44" class="sans" font-size="13.5" font-weight="700" fill="#FDE68A">HIREABLE NOW</text>
+  </g>
+</svg>

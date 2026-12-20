@@ -1,0 +1,139 @@
+{
+  "username": "ansh1325",
+  "leetcode_username": "ansh1325",
+  "codeforces_handle": "anshtiwarisocial",
+  "last_updated_utc": "2026-12-20 14:31 UTC",
+  "github": {
+    "contributions_1y": 594,
+    "total_commits_1y": 594,
+    "total_prs": 2,
+    "total_issues": 0,
+    "total_stars": 1,
+    "followers": 0,
+    "public_repos": 50,
+    "current_streak": 0,
+    "longest_streak": 24,
+    "languages": [
+      {
+        "name": "Python",
+        "bytes": 420000,
+        "pct": 54.5,
+        "color": "#00E5FF"
+      },
+      {
+        "name": "TypeScript",
+        "bytes": 215000,
+        "pct": 27.9,
+        "color": "#38BDF8"
+      },
+      {
+        "name": "JavaScript",
+        "bytes": 82000,
+        "pct": 10.6,
+        "color": "#D4AF37"
+      },
+      {
+        "name": "HTML",
+        "bytes": 32000,
+        "pct": 4.2,
+        "color": "#F97316"
+      },
+      {
+        "name": "CSS",
+        "bytes": 14000,
+        "pct": 1.8,
+        "color": "#A855F7"
+      },
+      {
+        "name": "C++",
+        "bytes": 8000,
+        "pct": 1.0,
+        "color": "#EF4444"
+      }
+    ],
+    "recent_repos": [
+      {
+        "name": "OutboundOS",
+        "url": "https://github.com/ansh1325/OutboundOS",
+        "homepage": "",
+        "description": "Self-hosted $0/mo autonomous cold outreach & deliverability OS. Antigravity-style ICP chat, 1-100+ domains, built-in 14d/28d P2P warmup, and 24/7 Oracle Free Tier support.",
+        "language": "Python",
+        "stars": 1,
+        "pushed_at": "2026-12-20",
+        "release": ""
+      },
+      {
+        "name": "athens",
+        "url": "https://github.com/ansh1325/athens",
+        "homepage": "https://athens-plum.vercel.app",
+        "description": "Production TypeScript full-stack platform deployed with automated CI checks.",
+        "language": "TypeScript",
+        "stars": 0,
+        "pushed_at": "2026-12-17",
+        "release": ""
+      },
+      {
+        "name": "Cloud-Harness-Project",
+        "url": "https://github.com/ansh1325/Cloud-Harness-Project",
+        "homepage": "",
+        "description": "Cloud-native harness and automated orchestration framework in Python.",
+        "language": "Python",
+        "stars": 0,
+        "pushed_at": "2026-11-17",
+        "release": ""
+      },
+      {
+        "name": "Forward-Deployed-Engg",
+        "url": "https://github.com/ansh1325/Forward-Deployed-Engg",
+        "homepage": "",
+        "description": "Cold-chain logistics AI control tower powered by LangGraph, Pinecone, and read-only SQL views.",
+        "language": "Python",
+        "stars": 0,
+        "pushed_at": "2026-11-17",
+        "release": ""
+      },
+      {
+        "name": "ORCHESTRATOR",
+        "url": "https://github.com/ansh1325/ORCHESTRATOR",
+        "homepage": "",
+        "description": "Multi-agent orchestration platform (Meta Global AI Developer Hackathon build).",
+        "language": "Python",
+        "stars": 0,
+        "pushed_at": "2026-11-12",
+        "release": ""
+      },
+      {
+        "name": "devops1",
+        "url": "https://github.com/ansh1325/devops1",
+        "homepage": "",
+        "description": "Hardened 4-stage CI/CD, non-root NGINX Alpine, HashiCorp Nomad, and Grafana Loki pipeline.",
+        "language": "HTML",
+        "stars": 0,
+        "pushed_at": "2026-10-21",
+        "release": ""
+      }
+    ]
+  },
+  "leetcode": {
+    "solved_total": 31,
+    "easy": 26,
+    "medium": 5,
+    "hard": 0,
+    "easy_total": 982,
+    "medium_total": 2166,
+    "hard_total": 1003,
+    "acceptance_rate": 67.16,
+    "ranking": 3773690,
+    "active_days": 49,
+    "max_streak": 24,
+    "contest_rating": 0,
+    "contests_attended": 0,
+    "badge_name": ""
+  },
+  "codeforces": {
+    "handle": "anshtiwarisocial",
+    "rating": 0,
+    "max_rating": 0,
+    "rank": "unrated"
+  }
+}

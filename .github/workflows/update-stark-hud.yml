@@ -1,0 +1,49 @@
+name: "J.A.R.V.I.S. // Stark HUD Auto-Sync"
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+  repository_dispatch:
+    types: [repo-updated]
+  push:
+    branches: [main, master]
+    paths:
+      - "scripts/update_stark_hud.py"
+      - "data/profile_state.json"
+
+permissions:
+  contents: write
+
+jobs:
+  sync-stark-hud:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run Stark HUD Sync Engine
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_PAT: ${{ secrets.PROFILE_PAT }}
+          GITHUB_USERNAME: ansh1325
+          LEETCODE_USERNAME: ansh1325
+          CODEFORCES_HANDLE: anshtiwarisocial
+        run: python scripts/update_stark_hud.py
+
+      - name: Commit updated HUD assets & README if changed
+        run: |
+          git config user.name "J.A.R.V.I.S. HUD Bot"
+          git config user.email "actions@github.com"
+          git add assets/stark-hero.svg assets/stark-telemetry.svg assets/stark-cp-hud.svg assets/stark-footer.svg data/profile_state.json README.md
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(jarvis): auto-sync Mark LXXXV GitHub & LeetCode HUD"
+            git push
+          else
+            echo "No telemetry delta detected."
+          fi

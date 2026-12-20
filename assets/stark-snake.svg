@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 72" width="100%" role="img" aria-label="Stark Contribution Grid Placeholder">
+  <rect x="2" y="2" width="996" height="68" rx="12" fill="#080D17" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="500" y="34" text-anchor="middle" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#00E5FF" letter-spacing="1.2">
+    ARC-REACTOR CONTRIBUTION SNAKE READY // AUTO-GENERATED ON GITHUB ACTIONS
+  </text>
+  <text x="500" y="53" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#94A3B8">
+    Push this repo &amp; run "Stark Contribution Snake" workflow once to animate your live contribution graph.
+  </text>
+</svg>
