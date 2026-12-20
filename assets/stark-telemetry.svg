@@ -18,19 +18,19 @@
 
   <g transform="translate(26, 68)">
     <text x="0" y="16" class="sans" font-size="13" fill="#94A3B8">Contributions (Past Year)</text>
-    <text x="285" y="16" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="#F8FAFC">594</text>
+    <text x="285" y="16" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="#F8FAFC">597</text>
 
     <text x="0" y="45" class="sans" font-size="13" fill="#94A3B8">Commits Logged (Past Year)</text>
-    <text x="285" y="45" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="#F8FAFC">594</text>
+    <text x="285" y="45" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="#F8FAFC">522</text>
 
     <text x="0" y="74" class="sans" font-size="13" fill="#94A3B8">Longest Contribution Streak</text>
-    <text x="285" y="74" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="#00E5FF">24 days</text>
+    <text x="285" y="74" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="#00E5FF">28 days</text>
 
     <text x="0" y="103" class="sans" font-size="13" fill="#94A3B8">Total Stars &amp; PRs</text>
     <text x="285" y="103" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="#FDE68A">1 stars / 2 PRs</text>
 
     <text x="0" y="132" class="sans" font-size="13" fill="#94A3B8">Public Source Repositories</text>
-    <text x="285" y="132" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="#F8FAFC">51</text>
+    <text x="285" y="132" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="#F8FAFC">49</text>
 
     <text x="0" y="164" class="mono" font-size="10.5" fill="#64748B">SOURCE: GITHUB GRAPHQL API (NO CACHE DECAY)</text>
   </g>
@@ -50,28 +50,28 @@
   <text x="530" y="34" class="mono" font-size="12" font-weight="700" fill="#FDE68A" letter-spacing="1.2">WEAPON MATRIX // CORE CODE LANGUAGES</text>
   <line x1="530" y1="46" x2="965" y2="46" stroke="#1E293B" stroke-width="1"/>
   <text x="530" y="74" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">Python</text>
-    <text x="965" y="74" text-anchor="end" class="mono" font-size="11.5" fill="#94A3B8">54.5%</text>
+    <text x="965" y="74" text-anchor="end" class="mono" font-size="11.5" fill="#94A3B8">65.8%</text>
     <rect x="530" y="80" width="435" height="7" rx="3.5" fill="#172033"/>
-    <rect x="530" y="80" width="237" height="7" rx="3.5" fill="#00E5FF"/>
-    <text x="530" y="103" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">TypeScript</text>
-    <text x="965" y="103" text-anchor="end" class="mono" font-size="11.5" fill="#94A3B8">27.9%</text>
+    <rect x="530" y="80" width="286" height="7" rx="3.5" fill="#00E5FF"/>
+    <text x="530" y="103" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">HTML</text>
+    <text x="965" y="103" text-anchor="end" class="mono" font-size="11.5" fill="#94A3B8">19.6%</text>
     <rect x="530" y="109" width="435" height="7" rx="3.5" fill="#172033"/>
-    <rect x="530" y="109" width="121" height="7" rx="3.5" fill="#38BDF8"/>
+    <rect x="530" y="109" width="85" height="7" rx="3.5" fill="#F97316"/>
     <text x="530" y="132" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">JavaScript</text>
-    <text x="965" y="132" text-anchor="end" class="mono" font-size="11.5" fill="#94A3B8">10.6%</text>
+    <text x="965" y="132" text-anchor="end" class="mono" font-size="11.5" fill="#94A3B8">6.3%</text>
     <rect x="530" y="138" width="435" height="7" rx="3.5" fill="#172033"/>
-    <rect x="530" y="138" width="46" height="7" rx="3.5" fill="#D4AF37"/>
-    <text x="530" y="161" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">HTML</text>
-    <text x="965" y="161" text-anchor="end" class="mono" font-size="11.5" fill="#94A3B8">4.2%</text>
+    <rect x="530" y="138" width="27" height="7" rx="3.5" fill="#D4AF37"/>
+    <text x="530" y="161" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">TypeScript</text>
+    <text x="965" y="161" text-anchor="end" class="mono" font-size="11.5" fill="#94A3B8">6.3%</text>
     <rect x="530" y="167" width="435" height="7" rx="3.5" fill="#172033"/>
-    <rect x="530" y="167" width="18" height="7" rx="3.5" fill="#F97316"/>
+    <rect x="530" y="167" width="27" height="7" rx="3.5" fill="#38BDF8"/>
     <text x="530" y="190" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">CSS</text>
-    <text x="965" y="190" text-anchor="end" class="mono" font-size="11.5" fill="#94A3B8">1.8%</text>
+    <text x="965" y="190" text-anchor="end" class="mono" font-size="11.5" fill="#94A3B8">1.3%</text>
     <rect x="530" y="196" width="435" height="7" rx="3.5" fill="#172033"/>
     <rect x="530" y="196" width="10" height="7" rx="3.5" fill="#A855F7"/>
-    <text x="530" y="219" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">C++</text>
-    <text x="965" y="219" text-anchor="end" class="mono" font-size="11.5" fill="#94A3B8">1.0%</text>
+    <text x="530" y="219" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">C</text>
+    <text x="965" y="219" text-anchor="end" class="mono" font-size="11.5" fill="#94A3B8">0.4%</text>
     <rect x="530" y="225" width="435" height="7" rx="3.5" fill="#172033"/>
-    <rect x="530" y="225" width="10" height="7" rx="3.5" fill="#EF4444"/>
+    <rect x="530" y="225" width="10" height="7" rx="3.5" fill="#555555"/>
   <text x="530" y="247" class="mono" font-size="10" fill="#64748B">FILTERED: NON-NOTEBOOK PRODUCTION SOURCE ONLY</text>
 </svg>

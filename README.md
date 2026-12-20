@@ -43,12 +43,12 @@ I am a **B.Tech Computer Science Engineering (Class of 2028)** builder specializ
 <!-- STARK_MISSIONS:START -->
 | Repository | Stack | Live / Release | Mission Brief | Updated |
 | :--- | :--- | :--- | :--- | :---: |
-| [**`OutboundOS`**](https://github.com/ansh1325/OutboundOS) | `Python` | ★ 1 | Self-hosted $0/mo autonomous cold outreach & deliverability OS. Antigravity-style ICP chat,... | `2026-12-20` |
+| [**`Ai-interviewer-opensource`**](https://github.com/ansh1325/Ai-interviewer-opensource) | `TypeScript` | [Live Demo](https://ai-interviewer-opensource.vercel.app) | Voice-to-voice AI interviewer streaming raw WebM audio to Gemini + PostgreSQL persistence. | `2026-12-20` |
+| [**`OutboundOS`**](https://github.com/ansh1325/OutboundOS) | `Python` | `v1.0.0` · ★ 1 | Self-hosted $0/mo autonomous cold outreach & deliverability OS. Antigravity-style ICP chat,... | `2026-12-20` |
 | [**`athens`**](https://github.com/ansh1325/athens) | `TypeScript` | [Live Demo](https://athens-plum.vercel.app) | 24/7 Emergency Dispatch Portal built with Next.js App Router, Twilio HMAC missed-call webhoo... | `2026-12-17` |
 | [**`Cloud-Harness-Project`**](https://github.com/ansh1325/Cloud-Harness-Project) | `Python` | Source Ready | Cloud-native harness and automated orchestration framework in Python. | `2026-11-17` |
 | [**`Forward-Deployed-Engg`**](https://github.com/ansh1325/Forward-Deployed-Engg) | `Python` | Source Ready | Cold-chain logistics AI control tower powered by LangGraph, Pinecone, and read-only SQL views. | `2026-11-17` |
 | [**`ORCHESTRATOR`**](https://github.com/ansh1325/ORCHESTRATOR) | `Python` | Source Ready | Multi-agent orchestration platform (Meta Global AI Developer Hackathon build). | `2026-11-12` |
-| [**`devops1`**](https://github.com/ansh1325/devops1) | `HTML` | Source Ready | Hardened 4-stage CI/CD, non-root NGINX Alpine, HashiCorp Nomad, and Grafana Loki pipeline. | `2026-10-21` |
 <!-- STARK_MISSIONS:END -->
 
 ---
