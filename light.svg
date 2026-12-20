@@ -14,20 +14,10 @@
     </linearGradient>
 
     <radialGradient id="reactorHalo" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.36"/>
-      <stop offset="55%" stop-color="#2563EB" stop-opacity="0.10"/>
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#2563EB" stop-opacity="0.06"/>
       <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
     </radialGradient>
-
-    <linearGradient id="armorGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#B91C1C"/>
-      <stop offset="100%" stop-color="#7F1D1D"/>
-    </linearGradient>
-
-    <linearGradient id="goldMaskGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#F59E0B"/>
-      <stop offset="100%" stop-color="#92400E"/>
-    </linearGradient>
 
     <linearGradient id="scanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#0284C7" stop-opacity="0"/>
@@ -36,11 +26,11 @@
     </linearGradient>
 
     <pattern id="techGrid" width="26" height="26" patternUnits="userSpaceOnUse">
-      <path d="M 26 0 L 0 0 0 26" fill="none" stroke="#2563EB" stroke-width="0.6" stroke-opacity="0.055"/>
+      <path d="M 26 0 L 0 0 0 26" fill="none" stroke="#2563EB" stroke-width="0.6" stroke-opacity="0.05"/>
     </pattern>
 
-    <clipPath id="leftClip">
-      <rect x="30" y="72" width="428" height="508" rx="16"/>
+    <clipPath id="portraitClip">
+      <rect x="44" y="116" width="400" height="310" rx="12"/>
     </clipPath>
   </defs>
 
@@ -49,29 +39,14 @@
   <rect x="10" y="10" width="1160" height="590" rx="20" fill="#FFFFFF" fill-opacity="0.72" stroke="url(#borderShimmer)" stroke-width="1.6"/>
   <rect x="10" y="10" width="1160" height="590" rx="20" fill="url(#techGrid)"/>
 
-  <!-- Drifting Ambient Reactor Dust (Subtle SMIL depth) -->
-  <circle cx="140" cy="180" r="1.8" fill="#0284C7" fill-opacity="0.45">
-    <animate attributeName="cy" values="180;155;180" dur="7s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="380" cy="340" r="1.5" fill="#D97706" fill-opacity="0.45">
-    <animate attributeName="cy" values="340;365;340" dur="8.5s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="1080" cy="120" r="1.8" fill="#0284C7" fill-opacity="0.35">
-    <animate attributeName="cy" values="120;142;120" dur="9s" repeatCount="indefinite"/>
-  </circle>
-
   <!-- Terminal Header Chrome -->
   <path d="M 10 30 Q 10 10 30 10 L 1150 10 Q 1170 10 1170 30 L 1170 54 L 10 54 Z" fill="#F1F5F9" fill-opacity="0.88"/>
   <line x1="10" y1="54" x2="1170" y2="54" stroke="#E2E8F0" stroke-width="1"/>
-
-  <!-- Traffic Lights -->
   <circle cx="34" cy="32" r="6" fill="#FF5F56"/>
   <circle cx="54" cy="32" r="6" fill="#FFBD2E"/>
   <circle cx="74" cy="32" r="6" fill="#27C93F"/>
-
   <text x="104" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#475569">ansh1325@stark-os:~/profile</text>
 
-  <!-- Right Editor Bar Tabs (decorative chrome) -->
   <text x="748" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#475569">Code  ·  Systems  ·  Stack  ·  Builds</text>
   <rect x="1072" y="21" width="78" height="22" rx="6" fill="#059669" fill-opacity="0.14" stroke="#059669" stroke-opacity="0.45"/>
   <circle cx="1086" cy="32" r="3.5" fill="#059669">
@@ -79,131 +54,115 @@
   </circle>
   <text x="1096" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#059669">ONLINE</text>
 
-  <!-- LEFT PANEL: VISUAL.MAP (38% width) -->
-  <rect x="30" y="72" width="428" height="508" rx="16" fill="#FFFFFF" fill-opacity="0.78" stroke="#2563EB" stroke-opacity="0.24" stroke-width="1.3"/>
-  <text x="50" y="98" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#0284C7" letter-spacing="1.2">VISUAL.MAP // MARK-LXXXV</text>
+  <!-- LEFT PANEL: VISUAL.MAP (38% width — Real ASCII Portrait + Iron Man Stark HUD Targeting) -->
+  <rect x="30" y="72" width="428" height="508" rx="16" fill="#FFFFFF" fill-opacity="0.80" stroke="#2563EB" stroke-opacity="0.24" stroke-width="1.3"/>
+  <text x="50" y="98" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#0284C7" letter-spacing="1.2">VISUAL.MAP // MARK-LXXXV HUD</text>
   <line x1="50" y1="108" x2="438" y2="108" stroke="#E2E8F0" stroke-width="1"/>
 
-  <!-- Clipped Visual Portrait Zone -->
-  <g clip-path="url(#leftClip)">
-    <!-- Staggered ASCII Stark Mask Texture -->
-    <text x="243" y="132.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.2" letter-spacing="1.1" fill="#0284C7" fill-opacity="0.216" xml:space="preserve">          ..::++**####**++::..          <animate attributeName="opacity" values="0;1" dur="0.35s" begin="0.08s" fill="freeze"/></text>
-    <text x="243" y="146.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.2" letter-spacing="1.1" fill="#0284C7" fill-opacity="0.153" xml:space="preserve">        .:+*#%@@##****##@@%#*+:.        <animate attributeName="opacity" values="0;1" dur="0.35s" begin="0.12s" fill="freeze"/></text>
-    <text x="243" y="160.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.2" letter-spacing="1.1" fill="#0284C7" fill-opacity="0.153" xml:space="preserve">      .:+#%@#*+:::....:::+*#%@#+:.      <animate attributeName="opacity" values="0;1" dur="0.35s" begin="0.16s" fill="freeze"/></text>
-    <text x="243" y="174.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.2" letter-spacing="1.1" fill="#0284C7" fill-opacity="0.216" xml:space="preserve">     .:+%@#+::  ..:++:..  ::+#@%+:      <animate attributeName="opacity" values="0;1" dur="0.35s" begin="0.2s" fill="freeze"/></text>
-    <text x="243" y="188.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.2" letter-spacing="1.1" fill="#0284C7" fill-opacity="0.153" xml:space="preserve">    .:+%@#:.  :+%@@@@@@%+:  .:#@%+:     <animate attributeName="opacity" values="0;1" dur="0.35s" begin="0.24s" fill="freeze"/></text>
-    <text x="243" y="202.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.2" letter-spacing="1.1" fill="#0284C7" fill-opacity="0.153" xml:space="preserve">    :+%@#:.  :#@@@@@@@@@@#:  .:#@%+:    <animate attributeName="opacity" values="0;1" dur="0.35s" begin="0.28s" fill="freeze"/></text>
-    <text x="243" y="216.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.2" letter-spacing="1.1" fill="#0284C7" fill-opacity="0.216" xml:space="preserve">   .:*%@+:   *@@#::..::#@@*   :+@%*:    <animate attributeName="opacity" values="0;1" dur="0.35s" begin="0.32s" fill="freeze"/></text>
-    <text x="243" y="230.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.2" letter-spacing="1.1" fill="#0284C7" fill-opacity="0.153" xml:space="preserve">   .:*%@+:  .%@#:======:#@%.  :+@%*:    <animate attributeName="opacity" values="0;1" dur="0.35s" begin="0.36s" fill="freeze"/></text>
-    <text x="243" y="244.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.2" letter-spacing="1.1" fill="#0284C7" fill-opacity="0.153" xml:space="preserve">   .:*%@+:  .%@#========#@%.  :+@%*:    <animate attributeName="opacity" values="0;1" dur="0.35s" begin="0.4s" fill="freeze"/></text>
-    <text x="243" y="258.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.2" letter-spacing="1.1" fill="#0284C7" fill-opacity="0.216" xml:space="preserve">    :+%@#:.  +%@%######%@%+  .:#@%+:    <animate attributeName="opacity" values="0;1" dur="0.35s" begin="0.44s" fill="freeze"/></text>
-    <text x="243" y="272.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.2" letter-spacing="1.1" fill="#0284C7" fill-opacity="0.153" xml:space="preserve">    .:+%@*:.  .:+#%@@%#+:.  .:*@%+:     <animate attributeName="opacity" values="0;1" dur="0.35s" begin="0.48s" fill="freeze"/></text>
-    <text x="243" y="286.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.2" letter-spacing="1.1" fill="#0284C7" fill-opacity="0.153" xml:space="preserve">     .:+%@#+:.   .::::.   .:+#@%+:      <animate attributeName="opacity" values="0;1" dur="0.35s" begin="0.52s" fill="freeze"/></text>
-    <text x="243" y="300.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.2" letter-spacing="1.1" fill="#0284C7" fill-opacity="0.216" xml:space="preserve">      ..:*%@%#+:..    ..:+#%@%*:..      <animate attributeName="opacity" values="0;1" dur="0.35s" begin="0.56s" fill="freeze"/></text>
-    <text x="243" y="314.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.2" letter-spacing="1.1" fill="#0284C7" fill-opacity="0.153" xml:space="preserve">        ..:+*%@%#++**++#%@%*+:..        <animate attributeName="opacity" values="0;1" dur="0.35s" begin="0.6s" fill="freeze"/></text>
-    <text x="243" y="328.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.2" letter-spacing="1.1" fill="#0284C7" fill-opacity="0.153" xml:space="preserve">     .:+**+=::+*#%@@@@%#*+::=+**+:.     <animate attributeName="opacity" values="0;1" dur="0.35s" begin="0.64s" fill="freeze"/></text>
-    <text x="243" y="342.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.2" letter-spacing="1.1" fill="#0284C7" fill-opacity="0.216" xml:space="preserve">   .:+%@%#+:.   .+*%%*+.   .:+#%@%+:    <animate attributeName="opacity" values="0;1" dur="0.35s" begin="0.68s" fill="freeze"/></text>
-    <text x="243" y="356.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.2" letter-spacing="1.1" fill="#0284C7" fill-opacity="0.153" xml:space="preserve">  .:*%@#*:.   :+%@%**%@%+:   .:*#@%*:   <animate attributeName="opacity" values="0;1" dur="0.35s" begin="0.72s" fill="freeze"/></text>
-    <text x="243" y="370.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.2" letter-spacing="1.1" fill="#0284C7" fill-opacity="0.153" xml:space="preserve"> .:+%@#+:.   .#@@+::::+@@#.   .:+#@%+:  <animate attributeName="opacity" values="0;1" dur="0.35s" begin="0.76s" fill="freeze"/></text>
-    <text x="243" y="384.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.2" letter-spacing="1.1" fill="#0284C7" fill-opacity="0.216" xml:space="preserve"> .:*%@*:.    :+@@#%@@%#@@+:    .:*@%*:  <animate attributeName="opacity" values="0;1" dur="0.35s" begin="0.8s" fill="freeze"/></text>
-
-    <!-- Sweeping Glass Scanline -->
-    <rect x="30" y="110" width="428" height="36" fill="url(#scanGrad)">
-      <animate attributeName="y" values="105;405;105" dur="7s" repeatCount="indefinite"/>
-    </rect>
-
-    <!-- Pulsing Reactor Radial Aura -->
-    <circle cx="243" cy="248" r="165" fill="url(#reactorHalo)">
-      <animate attributeName="r" values="154;172;154" dur="3.6s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.72;1;0.72" dur="3.6s" repeatCount="indefinite"/>
+  <g clip-path="url(#portraitClip)">
+    <!-- Soft Stark Reactor Glow behind Ansh's ASCII Portrait -->
+    <circle cx="244" cy="272" r="165" fill="url(#reactorHalo)">
+      <animate attributeName="r" values="154;172;154" dur="3.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.72;1;0.72" dur="3.8s" repeatCount="indefinite"/>
     </circle>
 
-    <!-- Counter-Rotating Holographic HUD Targeting Reticles (SMIL only) -->
+    <!-- Counter-Rotating Holographic Iron Man Targeting Reticles Framing Portrait -->
     <g>
-      <circle cx="243" cy="248" r="144" fill="none" stroke="#0284C7" stroke-opacity="0.44" stroke-width="1.4" stroke-dasharray="36 12 6 12"/>
-      <animateTransform attributeName="transform" type="rotate" from="0 243 248" to="360 243 248" dur="34s" repeatCount="indefinite"/>
+      <circle cx="244" cy="268" r="154" fill="none" stroke="#0284C7" stroke-opacity="0.34" stroke-width="1.2" stroke-dasharray="38 14 6 14"/>
+      <animateTransform attributeName="transform" type="rotate" from="0 244 268" to="360 244 268" dur="38s" repeatCount="indefinite"/>
     </g>
     <g>
-      <circle cx="243" cy="248" r="126" fill="none" stroke="#D97706" stroke-opacity="0.58" stroke-width="1.2" stroke-dasharray="16 20"/>
-      <circle cx="243" cy="248" r="110" fill="none" stroke="#0284C7" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="4 8"/>
-      <animateTransform attributeName="transform" type="rotate" from="360 243 248" to="0 243 248" dur="22s" repeatCount="indefinite"/>
+      <circle cx="244" cy="268" r="138" fill="none" stroke="#D97706" stroke-opacity="0.40" stroke-width="1.1" stroke-dasharray="16 24"/>
+      <animateTransform attributeName="transform" type="rotate" from="360 244 268" to="0 244 268" dur="26s" repeatCount="indefinite"/>
     </g>
-
-    <!-- Orbiting Arc Energy Nodes -->
     <g>
-      <circle cx="243" cy="104" r="3" fill="#0284C7"/>
-      <circle cx="387" cy="248" r="2.6" fill="#D97706"/>
-      <circle cx="99" cy="248" r="2.6" fill="#0284C7"/>
-      <animateTransform attributeName="transform" type="rotate" from="0 243 248" to="360 243 248" dur="14s" repeatCount="indefinite"/>
+      <circle cx="244" cy="114" r="2.8" fill="#0284C7"/>
+      <circle cx="398" cy="268" r="2.4" fill="#D97706"/>
+      <circle cx="90" cy="268" r="2.4" fill="#0284C7"/>
+      <animateTransform attributeName="transform" type="rotate" from="0 244 268" to="360 244 268" dur="14s" repeatCount="indefinite"/>
     </g>
 
-    <!-- Levitating Sculpted Iron Man Mark LXXXV Helmet + Pulsing Chest Arc Reactor -->
+    <!-- Real Photograph Converted Into SVG Character Portrait (SMIL float + staggered reveal) -->
     <g>
-      <animateTransform attributeName="transform" type="translate" values="0,-4;0,4;0,-4" dur="5.2s" repeatCount="indefinite"/>
-      <g transform="translate(243, 248) scale(1.22) translate(-150, -148)">
-        <!-- Armor Collar / Chestplate -->
-        <path d="M 86 230 L 112 192 L 188 192 L 214 230 L 194 246 L 106 246 Z"
-              fill="url(#armorGrad)" fill-opacity="0.92" stroke="#B45309" stroke-opacity="0.72" stroke-width="1.4"/>
-        <!-- Shoulder Highlights -->
-        <path d="M 96 226 L 116 198 L 128 198 L 114 232 Z" fill="url(#goldMaskGrad)" fill-opacity="0.28"/>
-        <path d="M 204 226 L 184 198 L 172 198 L 186 232 Z" fill="url(#goldMaskGrad)" fill-opacity="0.28"/>
-
-        <!-- Outer Crimson Helmet Shell -->
-        <path d="M 108 72 L 128 52 L 172 52 L 192 72 L 198 122 L 184 176 L 166 192 L 134 192 L 116 176 L 102 122 Z"
-              fill="url(#armorGrad)" stroke="#B45309" stroke-opacity="0.88" stroke-width="1.6"/>
-        <!-- Signature Gold Faceplate -->
-        <path d="M 124 67 L 138 67 L 142 84 L 158 84 L 162 67 L 176 67 L 183 114 L 175 147 L 164 152 L 161 179 L 139 179 L 136 152 L 125 147 L 117 114 Z"
-              fill="url(#goldMaskGrad)" stroke="#451A03" stroke-width="1.2"/>
-        <!-- Chin Vent & Brow Lines -->
-        <line x1="142" y1="163" x2="158" y2="163" stroke="#451A03" stroke-width="2" stroke-linecap="round"/>
-        <line x1="132" y1="95" x2="168" y2="95" stroke="#451A03" stroke-opacity="0.35" stroke-width="1"/>
-
-        <!-- Glowing Optical Visor Slits -->
-        <polygon points="121,107 145,114 141,121 123,115" fill="#07111F" stroke="#06B6D4" stroke-width="1"/>
-        <polygon points="123,109 143,114.5 140,119.5 124,114" fill="#06B6D4">
-          <animate attributeName="opacity" values="0.78;1;0.84;1;0.78" dur="2.6s" repeatCount="indefinite"/>
-        </polygon>
-        <polygon points="179,107 155,114 159,121 177,115" fill="#07111F" stroke="#06B6D4" stroke-width="1"/>
-        <polygon points="177,109 157,114.5 160,119.5 176,114" fill="#06B6D4">
-          <animate attributeName="opacity" values="0.78;1;0.84;1;0.78" dur="2.6s" repeatCount="indefinite"/>
-        </polygon>
-
-        <!-- Chest Arc Reactor with Animated Energy Pulse -->
-        <circle cx="150" cy="218" r="22" fill="#082032" stroke="#B45309" stroke-width="1.8"/>
-        <circle cx="150" cy="218" r="16" fill="none" stroke="#06B6D4" stroke-width="1" stroke-opacity="0.5">
-          <animate attributeName="r" values="14;20;14" dur="2.4s" repeatCount="indefinite"/>
-          <animate attributeName="stroke-opacity" values="0.75;0.1;0.75" dur="2.4s" repeatCount="indefinite"/>
-        </circle>
-        <polygon points="150,203 163,227 137,227" fill="#07192D" stroke="#06B6D4" stroke-width="2.2">
-          <animate attributeName="opacity" values="0.8;1;0.8" dur="2.4s" repeatCount="indefinite"/>
-        </polygon>
-        <circle cx="150" cy="219" r="4.5" fill="#E0F7FA">
-          <animate attributeName="r" values="4;5.5;4" dur="2.4s" repeatCount="indefinite"/>
-        </circle>
-      </g>
+      <animateTransform attributeName="transform" type="translate" values="0,-2;0,2;0,-2" dur="6s" repeatCount="indefinite"/>
+      <text x="244" y="158.4" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.6" letter-spacing="0.25" fill="#0F172A" xml:space="preserve">                         ·:::                                     <animate attributeName="opacity" values="0;0.96" dur="0.20s" begin="0.11s" fill="freeze"/></text>
+      <text x="244" y="166.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.6" letter-spacing="0.25" fill="#0F172A" xml:space="preserve">                     :####%%%@%%*+                                <animate attributeName="opacity" values="0;0.96" dur="0.20s" begin="0.13s" fill="freeze"/></text>
+      <text x="244" y="174.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.6" letter-spacing="0.25" fill="#0F172A" xml:space="preserve">                  :#@%****#%%%%%#%#*:                             <animate attributeName="opacity" values="0;0.96" dur="0.20s" begin="0.15s" fill="freeze"/></text>
+      <text x="244" y="182.7" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.6" letter-spacing="0.25" fill="#0F172A" xml:space="preserve">                 #@%#####%%%%%%%%#++@#                            <animate attributeName="opacity" values="0;0.96" dur="0.20s" begin="0.17s" fill="freeze"/></text>
+      <text x="244" y="190.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.6" letter-spacing="0.25" fill="#0F172A" xml:space="preserve">               :#@%##%%%%%%%##**%#+*%@%:                          <animate attributeName="opacity" values="0;0.96" dur="0.20s" begin="0.19s" fill="freeze"/></text>
+      <text x="244" y="198.9" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.6" letter-spacing="0.25" fill="#0F172A" xml:space="preserve">               #@%%%%%%%#+:··...:%%%%%@%+                         <animate attributeName="opacity" values="0;0.96" dur="0.20s" begin="0.21s" fill="freeze"/></text>
+      <text x="244" y="207.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.6" letter-spacing="0.25" fill="#0F172A" xml:space="preserve">              *@@%%%##*+:·.......:#%%%%#%+                        <animate attributeName="opacity" values="0;0.96" dur="0.20s" begin="0.23s" fill="freeze"/></text>
+      <text x="244" y="215.1" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.6" letter-spacing="0.25" fill="#0F172A" xml:space="preserve">              %@%#**++:···.........:#%%%@%                        <animate attributeName="opacity" values="0;0.96" dur="0.20s" begin="0.25s" fill="freeze"/></text>
+      <text x="244" y="223.2" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.6" letter-spacing="0.25" fill="#0F172A" xml:space="preserve">             +@%#*++::··.....·::::...+#+*@:                       <animate attributeName="opacity" values="0;0.96" dur="0.20s" begin="0.27s" fill="freeze"/></text>
+      <text x="244" y="231.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.6" letter-spacing="0.25" fill="#0F172A" xml:space="preserve">             *@#+++:·....:+#%%*:+++·..:·:#+                       <animate attributeName="opacity" values="0;0.96" dur="0.20s" begin="0.29s" fill="freeze"/></text>
+      <text x="244" y="239.4" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.6" letter-spacing="0.25" fill="#0F172A" xml:space="preserve">             +@#+++:++++:+#%%%%#*:....·::+:                       <animate attributeName="opacity" values="0;0.96" dur="0.20s" begin="0.31s" fill="freeze"/></text>
+      <text x="244" y="247.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.6" letter-spacing="0.25" fill="#0F172A" xml:space="preserve">             :%%:*#%%%%%:..:+**+·.....··:+·                       <animate attributeName="opacity" values="0;0.96" dur="0.20s" begin="0.33s" fill="freeze"/></text>
+      <text x="244" y="255.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.6" letter-spacing="0.25" fill="#0F172A" xml:space="preserve">              #@+#*##%%%+.....·+:··....··:·                       <animate attributeName="opacity" values="0;0.96" dur="0.20s" begin="0.35s" fill="freeze"/></text>
+      <text x="244" y="263.7" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.6" letter-spacing="0.25" fill="#0F172A" xml:space="preserve">              :@#+*###*+:··.·+::*##+:··.·%+                       <animate attributeName="opacity" values="0;0.96" dur="0.20s" begin="0.37s" fill="freeze"/></text>
+      <text x="244" y="271.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.6" letter-spacing="0.25" fill="#0F172A" xml:space="preserve">               *@*++:··++#**##+·+%%*:··.·#:                       <animate attributeName="opacity" values="0;0.96" dur="0.20s" begin="0.39s" fill="freeze"/></text>
+      <text x="244" y="279.9" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.6" letter-spacing="0.25" fill="#0F172A" xml:space="preserve">                *@*···:*#%%#*++::***:···*:                        <animate attributeName="opacity" values="0;0.96" dur="0.20s" begin="0.41s" fill="freeze"/></text>
+      <text x="244" y="288.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.6" letter-spacing="0.25" fill="#0F172A" xml:space="preserve">                 +%+::+#%##*::····.·::::#:                        <animate attributeName="opacity" values="0;0.96" dur="0.20s" begin="0.43s" fill="freeze"/></text>
+      <text x="244" y="296.1" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.6" letter-spacing="0.25" fill="#0F172A" xml:space="preserve">                  :+#*+*##**+**+·..·:::+%#:·                      <animate attributeName="opacity" values="0;0.96" dur="0.20s" begin="0.45s" fill="freeze"/></text>
+      <text x="244" y="304.2" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.6" letter-spacing="0.25" fill="#0F172A" xml:space="preserve">                    :#*+**++++:···:++++**+:+*:                    <animate attributeName="opacity" values="0;0.96" dur="0.20s" begin="0.47s" fill="freeze"/></text>
+      <text x="244" y="312.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.6" letter-spacing="0.25" fill="#0F172A" xml:space="preserve">                     +*+***++++**+******+:·::·:··                 <animate attributeName="opacity" values="0;0.96" dur="0.20s" begin="0.49s" fill="freeze"/></text>
+      <text x="244" y="320.4" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.6" letter-spacing="0.25" fill="#0F172A" xml:space="preserve">                     +::+#########******::::...·#:·               <animate attributeName="opacity" values="0;0.96" dur="0.20s" begin="0.51s" fill="freeze"/></text>
+      <text x="244" y="328.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.6" letter-spacing="0.25" fill="#1D4ED8" xml:space="preserve">                    +#+*#%%%%####****#*++++·...:·.:+·             <animate attributeName="opacity" values="0;0.96" dur="0.20s" begin="0.53s" fill="freeze"/></text>
+      <text x="244" y="336.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.6" letter-spacing="0.25" fill="#1D4ED8" xml:space="preserve">                    #%%#**++:+#####*******·...·:...·:·            <animate attributeName="opacity" values="0;0.96" dur="0.20s" begin="0.55s" fill="freeze"/></text>
+      <text x="244" y="344.7" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.6" letter-spacing="0.25" fill="#1D4ED8" xml:space="preserve">                  :%#·.......+%###**#####:...·:......··.          <animate attributeName="opacity" values="0;0.96" dur="0.20s" begin="0.57s" fill="freeze"/></text>
+      <text x="244" y="352.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.6" letter-spacing="0.25" fill="#1D4ED8" xml:space="preserve">                 +*:.....·:··:#%%######*·....:........·:.         <animate attributeName="opacity" values="0;0.96" dur="0.20s" begin="0.59s" fill="freeze"/></text>
+      <text x="244" y="360.9" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.6" letter-spacing="0.25" fill="#1D4ED8" xml:space="preserve">               :++..·...·:·.··*%%####**·....:·.........··.        <animate attributeName="opacity" values="0;0.96" dur="0.20s" begin="0.61s" fill="freeze"/></text>
+      <text x="244" y="369.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.6" letter-spacing="0.25" fill="#1D4ED8" xml:space="preserve">              ::·...·..·:·...·*%%###*·.....···..........·:·       <animate attributeName="opacity" values="0;0.96" dur="0.20s" begin="0.63s" fill="freeze"/></text>
+      <text x="244" y="377.1" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.6" letter-spacing="0.25" fill="#1D4ED8" xml:space="preserve">            +::········::··+:·+@@%#+·:*##*#*:.........·.·::.      <animate attributeName="opacity" values="0;0.96" dur="0.20s" begin="0.65s" fill="freeze"/></text>
+      <text x="244" y="385.2" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.6" letter-spacing="0.25" fill="#1D4ED8" xml:space="preserve">          ····:::::+:··+:·::**:#%%+:++****+··········:::::·+:     <animate attributeName="opacity" values="0;0.96" dur="0.20s" begin="0.67s" fill="freeze"/></text>
+      <text x="244" y="393.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.6" letter-spacing="0.25" fill="#1D4ED8" xml:space="preserve">         ··.·················:::*:::::+:::·..··..····:··::::·.    <animate attributeName="opacity" values="0;0.96" dur="0.20s" begin="0.69s" fill="freeze"/></text>
+      <text x="244" y="401.4" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.6" letter-spacing="0.25" fill="#1D4ED8" xml:space="preserve">         .......··...........··.····.··..............··.··....    <animate attributeName="opacity" values="0;0.96" dur="0.20s" begin="0.71s" fill="freeze"/></text>
     </g>
+
+    <!-- Stark J.A.R.V.I.S. Visor Reticle Corner Brackets Framing Portrait -->
+    <path d="M 56 150 L 56 126 L 80 126" fill="none" stroke="#D97706" stroke-opacity="0.72" stroke-width="1.6"/>
+    <path d="M 408 126 L 432 126 L 432 150" fill="none" stroke="#D97706" stroke-opacity="0.72" stroke-width="1.6"/>
+    <path d="M 56 392 L 56 416 L 80 416" fill="none" stroke="#B91C1C" stroke-opacity="0.72" stroke-width="1.6"/>
+    <path d="M 408 416 L 432 416 L 432 392" fill="none" stroke="#B91C1C" stroke-opacity="0.72" stroke-width="1.6"/>
+
+    <!-- Live Horizontal Scanline Sweep -->
+    <rect x="44" y="120" width="400" height="28" fill="url(#scanGrad)">
+      <animate attributeName="y" values="116;396;116" dur="6.8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Animated Miniature Chest Arc Reactor Emblem Above Identity Divider -->
+  <g transform="translate(244, 434)">
+    <circle cx="0" cy="0" r="15" fill="#082032" stroke="#D97706" stroke-width="1.4"/>
+    <circle cx="0" cy="0" r="11" fill="none" stroke="#0284C7" stroke-width="1" stroke-opacity="0.5">
+      <animate attributeName="r" values="9;14;9" dur="2.4s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.85;0.1;0.85" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <polygon points="0,-8 8,6 -8,6" fill="#082032" stroke="#0284C7" stroke-width="1.8">
+      <animate attributeName="opacity" values="0.78;1;0.78" dur="2.4s" repeatCount="indefinite"/>
+    </polygon>
+    <circle cx="0" cy="1" r="2.6" fill="#E0F7FA"/>
   </g>
 
   <!-- Left Identity Caption & Animated CLI Prompt -->
-  <line x1="50" y1="436" x2="438" y2="436" stroke="#E2E8F0" stroke-width="1"/>
-  <text x="244" y="464" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#D97706" letter-spacing="1.2">[ B.TECH CSE '28 // ENGINEERING ]</text>
-  <text x="244" y="492" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" fill="#0F172A">AI Systems &amp; Full-Stack Builder</text>
-  <text x="244" y="514" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#475569">Agents · Distributed RAG · Production Web</text>
+  <line x1="50" y1="434" x2="222" y2="434" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="266" y1="434" x2="438" y2="434" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="244" y="466" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#D97706" letter-spacing="1.2">[ B.TECH CSE '28 // ENGINEERING ]</text>
+  <text x="244" y="494" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" fill="#0F172A">AI Systems &amp; Full-Stack Builder</text>
+  <text x="244" y="516" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#475569">Agents · Distributed RAG · Production Web</text>
 
-  <rect x="58" y="532" width="372" height="30" rx="7" fill="#F8FAFC" fill-opacity="0.92" stroke="#E2E8F0" stroke-width="1"/>
-  <text x="74" y="551" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#059669">~/ansh1325 $</text>
-  <text x="164" y="551" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#0F172A">build --ship --production</text>
-  <rect x="352" y="540" width="7" height="14" fill="#0284C7">
+  <rect x="58" y="534" width="372" height="30" rx="7" fill="#F8FAFC" fill-opacity="0.94" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="74" y="553" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#059669">~/ansh1325 $</text>
+  <text x="164" y="553" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#0F172A">build --ship --production</text>
+  <rect x="352" y="542" width="7" height="14" fill="#0284C7">
     <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
   </rect>
 
   <!-- RIGHT PANEL: SYSTEM.INFO (60% width) -->
-  <rect x="478" y="72" width="672" height="508" rx="16" fill="#FFFFFF" fill-opacity="0.78" stroke="#0EA5E9" stroke-opacity="0.24" stroke-width="1.3"/>
+  <rect x="478" y="72" width="672" height="508" rx="16" fill="#FFFFFF" fill-opacity="0.80" stroke="#0EA5E9" stroke-opacity="0.24" stroke-width="1.3"/>
   <text x="502" y="98" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#0284C7" letter-spacing="1.2">SYSTEM.INFO</text>
   <text x="1126" y="98" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#475569">ansh@github:~$ ./profile.sh</text>
   <line x1="502" y1="108" x2="1126" y2="108" stroke="#E2E8F0" stroke-width="1"/>
 
-  <!-- Aligned Key-Value Profile Block (Labels Right-Aligned x=596, Values Left-Aligned x=612) -->
   <text x="596" y="140" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#475569">&gt; NAME</text>
   <text x="612" y="142" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="23" font-weight="800" fill="#0F172A" letter-spacing="0.4">Ansh Tiwari</text>
 
@@ -221,179 +180,177 @@
   <text x="596" y="246" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#475569">&gt; VERIFIED</text>
   <text x="612" y="246" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#D97706">Oracle Agentic AI Certified · 100xDevs Web Dev + DevOps</text>
 
-  <!-- Tech Stack Section (Clean Pill Grid Covering ALL Core Technologies — Zero % Bars) -->
   <line x1="502" y1="266" x2="1126" y2="266" stroke="#E2E8F0" stroke-width="1"/>
   <text x="502" y="284" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#0284C7" letter-spacing="1.2">ENGINEERING STACK</text>
   <g transform="translate(502, 294)">
-      <rect x="0" y="0" width="73" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.92" stroke="#0284C7" stroke-opacity="0.34" stroke-width="1"/>
+      <rect x="0" y="0" width="73" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.94" stroke="#0284C7" stroke-opacity="0.34" stroke-width="1"/>
       <circle cx="11" cy="12.5" r="3" fill="#0284C7">
-        <animate attributeName="opacity" values="0.6;1;0.6" dur="3.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.65;1;0.65" dur="3.4s" repeatCount="indefinite"/>
       </circle>
       <text x="20" y="16.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1E293B">Python</text>
     </g>
     <g transform="translate(582.8, 294)">
-      <rect x="0" y="0" width="104" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.92" stroke="#2563EB" stroke-opacity="0.34" stroke-width="1"/>
+      <rect x="0" y="0" width="104" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.94" stroke="#2563EB" stroke-opacity="0.34" stroke-width="1"/>
       <circle cx="11" cy="12.5" r="3" fill="#2563EB">
-        <animate attributeName="opacity" values="0.6;1;0.6" dur="3.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.65;1;0.65" dur="3.4s" repeatCount="indefinite"/>
       </circle>
       <text x="20" y="16.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1E293B">TypeScript</text>
     </g>
     <g transform="translate(694.8, 294)">
-      <rect x="0" y="0" width="104" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.92" stroke="#D97706" stroke-opacity="0.34" stroke-width="1"/>
+      <rect x="0" y="0" width="104" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.94" stroke="#D97706" stroke-opacity="0.34" stroke-width="1"/>
       <circle cx="11" cy="12.5" r="3" fill="#D97706">
-        <animate attributeName="opacity" values="0.6;1;0.6" dur="3.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.65;1;0.65" dur="3.4s" repeatCount="indefinite"/>
       </circle>
       <text x="20" y="16.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1E293B">JavaScript</text>
     </g>
     <g transform="translate(806.8, 294)">
-      <rect x="0" y="0" width="56" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.92" stroke="#B91C1C" stroke-opacity="0.34" stroke-width="1"/>
+      <rect x="0" y="0" width="56" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.94" stroke="#B91C1C" stroke-opacity="0.34" stroke-width="1"/>
       <circle cx="11" cy="12.5" r="3" fill="#B91C1C">
-        <animate attributeName="opacity" values="0.6;1;0.6" dur="3.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.65;1;0.65" dur="3.4s" repeatCount="indefinite"/>
       </circle>
       <text x="20" y="16.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1E293B">C++</text>
     </g>
     <g transform="translate(870.8, 294)">
-      <rect x="0" y="0" width="57" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.92" stroke="#F59E0B" stroke-opacity="0.34" stroke-width="1"/>
+      <rect x="0" y="0" width="57" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.94" stroke="#F59E0B" stroke-opacity="0.34" stroke-width="1"/>
       <circle cx="11" cy="12.5" r="3" fill="#F59E0B">
-        <animate attributeName="opacity" values="0.6;1;0.6" dur="3.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.65;1;0.65" dur="3.4s" repeatCount="indefinite"/>
       </circle>
       <text x="20" y="16.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1E293B">Java</text>
     </g>
     <g transform="translate(936.0, 294)">
-      <rect x="0" y="0" width="56" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.92" stroke="#059669" stroke-opacity="0.34" stroke-width="1"/>
+      <rect x="0" y="0" width="56" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.94" stroke="#059669" stroke-opacity="0.34" stroke-width="1"/>
       <circle cx="11" cy="12.5" r="3" fill="#059669">
-        <animate attributeName="opacity" values="0.6;1;0.6" dur="3.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.65;1;0.65" dur="3.4s" repeatCount="indefinite"/>
       </circle>
       <text x="20" y="16.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1E293B">SQL</text>
     </g>
     <g transform="translate(502, 327)">
-      <rect x="0" y="0" width="88" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.92" stroke="#0284C7" stroke-opacity="0.34" stroke-width="1"/>
+      <rect x="0" y="0" width="88" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.94" stroke="#0284C7" stroke-opacity="0.34" stroke-width="1"/>
       <circle cx="11" cy="12.5" r="3" fill="#0284C7">
-        <animate attributeName="opacity" values="0.6;1;0.6" dur="3.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.65;1;0.65" dur="3.4s" repeatCount="indefinite"/>
       </circle>
       <text x="20" y="16.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1E293B">React 19</text>
     </g>
     <g transform="translate(598.4, 327)">
-      <rect x="0" y="0" width="81" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.92" stroke="#475569" stroke-opacity="0.34" stroke-width="1"/>
+      <rect x="0" y="0" width="81" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.94" stroke="#475569" stroke-opacity="0.34" stroke-width="1"/>
       <circle cx="11" cy="12.5" r="3" fill="#475569">
-        <animate attributeName="opacity" values="0.6;1;0.6" dur="3.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.65;1;0.65" dur="3.4s" repeatCount="indefinite"/>
       </circle>
       <text x="20" y="16.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1E293B">Next.js</text>
     </g>
     <g transform="translate(687.0, 327)">
-      <rect x="0" y="0" width="81" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.92" stroke="#059669" stroke-opacity="0.34" stroke-width="1"/>
+      <rect x="0" y="0" width="81" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.94" stroke="#059669" stroke-opacity="0.34" stroke-width="1"/>
       <circle cx="11" cy="12.5" r="3" fill="#059669">
-        <animate attributeName="opacity" values="0.6;1;0.6" dur="3.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.65;1;0.65" dur="3.4s" repeatCount="indefinite"/>
       </circle>
       <text x="20" y="16.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1E293B">Node.js</text>
     </g>
     <g transform="translate(775.6, 327)">
-      <rect x="0" y="0" width="81" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.92" stroke="#475569" stroke-opacity="0.34" stroke-width="1"/>
+      <rect x="0" y="0" width="81" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.94" stroke="#475569" stroke-opacity="0.34" stroke-width="1"/>
       <circle cx="11" cy="12.5" r="3" fill="#475569">
-        <animate attributeName="opacity" values="0.6;1;0.6" dur="3.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.65;1;0.65" dur="3.4s" repeatCount="indefinite"/>
       </circle>
       <text x="20" y="16.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1E293B">Express</text>
     </g>
     <g transform="translate(864.2, 327)">
-      <rect x="0" y="0" width="81" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.92" stroke="#0284C7" stroke-opacity="0.34" stroke-width="1"/>
+      <rect x="0" y="0" width="81" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.94" stroke="#0284C7" stroke-opacity="0.34" stroke-width="1"/>
       <circle cx="11" cy="12.5" r="3" fill="#0284C7">
-        <animate attributeName="opacity" values="0.6;1;0.6" dur="3.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.65;1;0.65" dur="3.4s" repeatCount="indefinite"/>
       </circle>
       <text x="20" y="16.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1E293B">FastAPI</text>
     </g>
     <g transform="translate(952.8000000000001, 327)">
-      <rect x="0" y="0" width="56" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.92" stroke="#F59E0B" stroke-opacity="0.34" stroke-width="1"/>
+      <rect x="0" y="0" width="56" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.94" stroke="#F59E0B" stroke-opacity="0.34" stroke-width="1"/>
       <circle cx="11" cy="12.5" r="3" fill="#F59E0B">
-        <animate attributeName="opacity" values="0.6;1;0.6" dur="3.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.65;1;0.65" dur="3.4s" repeatCount="indefinite"/>
       </circle>
       <text x="20" y="16.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1E293B">Bun</text>
     </g>
     <g transform="translate(502, 360)">
-      <rect x="0" y="0" width="104" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.92" stroke="#2563EB" stroke-opacity="0.34" stroke-width="1"/>
+      <rect x="0" y="0" width="104" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.94" stroke="#2563EB" stroke-opacity="0.34" stroke-width="1"/>
       <circle cx="11" cy="12.5" r="3" fill="#2563EB">
-        <animate attributeName="opacity" values="0.6;1;0.6" dur="3.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.65;1;0.65" dur="3.4s" repeatCount="indefinite"/>
       </circle>
       <text x="20" y="16.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1E293B">PostgreSQL</text>
     </g>
     <g transform="translate(614.0, 360)">
-      <rect x="0" y="0" width="73" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.92" stroke="#B91C1C" stroke-opacity="0.34" stroke-width="1"/>
+      <rect x="0" y="0" width="73" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.94" stroke="#B91C1C" stroke-opacity="0.34" stroke-width="1"/>
       <circle cx="11" cy="12.5" r="3" fill="#B91C1C">
-        <animate attributeName="opacity" values="0.6;1;0.6" dur="3.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.65;1;0.65" dur="3.4s" repeatCount="indefinite"/>
       </circle>
       <text x="20" y="16.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1E293B">Qdrant</text>
     </g>
     <g transform="translate(694.8, 360)">
-      <rect x="0" y="0" width="81" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.92" stroke="#059669" stroke-opacity="0.34" stroke-width="1"/>
+      <rect x="0" y="0" width="81" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.94" stroke="#059669" stroke-opacity="0.34" stroke-width="1"/>
       <circle cx="11" cy="12.5" r="3" fill="#059669">
-        <animate attributeName="opacity" values="0.6;1;0.6" dur="3.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.65;1;0.65" dur="3.4s" repeatCount="indefinite"/>
       </circle>
       <text x="20" y="16.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1E293B">MongoDB</text>
     </g>
     <g transform="translate(783.4, 360)">
-      <rect x="0" y="0" width="73" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.92" stroke="#0284C7" stroke-opacity="0.34" stroke-width="1"/>
+      <rect x="0" y="0" width="73" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.94" stroke="#0284C7" stroke-opacity="0.34" stroke-width="1"/>
       <circle cx="11" cy="12.5" r="3" fill="#0284C7">
-        <animate attributeName="opacity" values="0.6;1;0.6" dur="3.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.65;1;0.65" dur="3.4s" repeatCount="indefinite"/>
       </circle>
       <text x="20" y="16.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1E293B">SQLite</text>
     </g>
     <g transform="translate(864.1999999999999, 360)">
-      <rect x="0" y="0" width="104" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.92" stroke="#475569" stroke-opacity="0.34" stroke-width="1"/>
+      <rect x="0" y="0" width="104" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.94" stroke="#475569" stroke-opacity="0.34" stroke-width="1"/>
       <circle cx="11" cy="12.5" r="3" fill="#475569">
-        <animate attributeName="opacity" values="0.6;1;0.6" dur="3.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.65;1;0.65" dur="3.4s" repeatCount="indefinite"/>
       </circle>
       <text x="20" y="16.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1E293B">Prisma ORM</text>
     </g>
     <g transform="translate(976.1999999999999, 360)">
-      <rect x="0" y="0" width="81" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.92" stroke="#F59E0B" stroke-opacity="0.34" stroke-width="1"/>
+      <rect x="0" y="0" width="81" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.94" stroke="#F59E0B" stroke-opacity="0.34" stroke-width="1"/>
       <circle cx="11" cy="12.5" r="3" fill="#F59E0B">
-        <animate attributeName="opacity" values="0.6;1;0.6" dur="3.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.65;1;0.65" dur="3.4s" repeatCount="indefinite"/>
       </circle>
       <text x="20" y="16.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1E293B">Inngest</text>
     </g>
     <g transform="translate(502, 393)">
-      <rect x="0" y="0" width="96" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.92" stroke="#D97706" stroke-opacity="0.34" stroke-width="1"/>
+      <rect x="0" y="0" width="96" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.94" stroke="#D97706" stroke-opacity="0.34" stroke-width="1"/>
       <circle cx="11" cy="12.5" r="3" fill="#D97706">
-        <animate attributeName="opacity" values="0.6;1;0.6" dur="3.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.65;1;0.65" dur="3.4s" repeatCount="indefinite"/>
       </circle>
       <text x="20" y="16.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1E293B">LangGraph</text>
     </g>
     <g transform="translate(606.2, 393)">
-      <rect x="0" y="0" width="56" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.92" stroke="#0284C7" stroke-opacity="0.34" stroke-width="1"/>
+      <rect x="0" y="0" width="56" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.94" stroke="#0284C7" stroke-opacity="0.34" stroke-width="1"/>
       <circle cx="11" cy="12.5" r="3" fill="#0284C7">
-        <animate attributeName="opacity" values="0.6;1;0.6" dur="3.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.65;1;0.65" dur="3.4s" repeatCount="indefinite"/>
       </circle>
       <text x="20" y="16.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1E293B">MCP</text>
     </g>
     <g transform="translate(670.2, 393)">
-      <rect x="0" y="0" width="73" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.92" stroke="#059669" stroke-opacity="0.34" stroke-width="1"/>
+      <rect x="0" y="0" width="73" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.94" stroke="#059669" stroke-opacity="0.34" stroke-width="1"/>
       <circle cx="11" cy="12.5" r="3" fill="#059669">
-        <animate attributeName="opacity" values="0.6;1;0.6" dur="3.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.65;1;0.65" dur="3.4s" repeatCount="indefinite"/>
       </circle>
       <text x="20" y="16.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1E293B">WebRTC</text>
     </g>
     <g transform="translate(751.0, 393)">
-      <rect x="0" y="0" width="73" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.92" stroke="#2563EB" stroke-opacity="0.34" stroke-width="1"/>
+      <rect x="0" y="0" width="73" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.94" stroke="#2563EB" stroke-opacity="0.34" stroke-width="1"/>
       <circle cx="11" cy="12.5" r="3" fill="#2563EB">
-        <animate attributeName="opacity" values="0.6;1;0.6" dur="3.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.65;1;0.65" dur="3.4s" repeatCount="indefinite"/>
       </circle>
       <text x="20" y="16.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1E293B">Docker</text>
     </g>
     <g transform="translate(831.8, 393)">
-      <rect x="0" y="0" width="104" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.92" stroke="#2563EB" stroke-opacity="0.34" stroke-width="1"/>
+      <rect x="0" y="0" width="104" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.94" stroke="#2563EB" stroke-opacity="0.34" stroke-width="1"/>
       <circle cx="11" cy="12.5" r="3" fill="#2563EB">
-        <animate attributeName="opacity" values="0.6;1;0.6" dur="3.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.65;1;0.65" dur="3.4s" repeatCount="indefinite"/>
       </circle>
       <text x="20" y="16.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1E293B">Kubernetes</text>
     </g>
     <g transform="translate(943.8, 393)">
-      <rect x="0" y="0" width="120" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.92" stroke="#475569" stroke-opacity="0.34" stroke-width="1"/>
+      <rect x="0" y="0" width="120" height="25" rx="6" fill="#F8FAFC" fill-opacity="0.94" stroke="#475569" stroke-opacity="0.34" stroke-width="1"/>
       <circle cx="11" cy="12.5" r="3" fill="#475569">
-        <animate attributeName="opacity" values="0.6;1;0.6" dur="3.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.65;1;0.65" dur="3.4s" repeatCount="indefinite"/>
       </circle>
       <text x="20" y="16.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1E293B">GitHub CI/CD</text>
     </g>
 
-  <!-- Selected Builds Section -->
   <line x1="502" y1="432" x2="1126" y2="432" stroke="#E2E8F0" stroke-width="1"/>
   <text x="502" y="446" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#0284C7" letter-spacing="1.2">SELECTED BUILDS</text>
   <g transform="translate(0, 14)">
@@ -423,7 +380,6 @@
     </g>
   </g>
 
-  <!-- Footer Links Row -->
   <line x1="502" y1="544" x2="1126" y2="544" stroke="#E2E8F0" stroke-width="1"/>
   <text x="502" y="564" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569">github.com/ansh1325   ·   linkedin.com/in/anshprogrammer   ·   x.com/anshprogrammer</text>
 </svg>
