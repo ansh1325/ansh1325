@@ -44,7 +44,7 @@ I am a **B.Tech Computer Science Engineering (Class of 2028)** builder specializ
 | Repository | Stack | Live / Release | Mission Brief | Updated |
 | :--- | :--- | :--- | :--- | :---: |
 | [**`OutboundOS`**](https://github.com/ansh1325/OutboundOS) | `Python` | ★ 1 | Self-hosted $0/mo autonomous cold outreach & deliverability OS. Antigravity-style ICP chat,... | `2026-12-20` |
-| [**`athens`**](https://github.com/ansh1325/athens) | `TypeScript` | [Live Demo](https://athens-plum.vercel.app) | Production TypeScript full-stack platform deployed with automated CI checks. | `2026-12-17` |
+| [**`athens`**](https://github.com/ansh1325/athens) | `TypeScript` | [Live Demo](https://athens-plum.vercel.app) | 24/7 Emergency Dispatch Portal built with Next.js App Router, Twilio HMAC missed-call webhoo... | `2026-12-17` |
 | [**`Cloud-Harness-Project`**](https://github.com/ansh1325/Cloud-Harness-Project) | `Python` | Source Ready | Cloud-native harness and automated orchestration framework in Python. | `2026-11-17` |
 | [**`Forward-Deployed-Engg`**](https://github.com/ansh1325/Forward-Deployed-Engg) | `Python` | Source Ready | Cold-chain logistics AI control tower powered by LangGraph, Pinecone, and read-only SQL views. | `2026-11-17` |
 | [**`ORCHESTRATOR`**](https://github.com/ansh1325/ORCHESTRATOR) | `Python` | Source Ready | Multi-agent orchestration platform (Meta Global AI Developer Hackathon build). | `2026-11-12` |

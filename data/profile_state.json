@@ -2,7 +2,7 @@
   "username": "ansh1325",
   "leetcode_username": "ansh1325",
   "codeforces_handle": "anshtiwarisocial",
-  "last_updated_utc": "2026-12-20 14:31 UTC",
+  "last_updated_utc": "2026-12-20 15:22 UTC",
   "github": {
     "contributions_1y": 594,
     "total_commits_1y": 594,
@@ -10,7 +10,7 @@
     "total_issues": 0,
     "total_stars": 1,
     "followers": 0,
-    "public_repos": 50,
+    "public_repos": 51,
     "current_streak": 0,
     "longest_streak": 24,
     "languages": [
@@ -66,7 +66,7 @@
         "name": "athens",
         "url": "https://github.com/ansh1325/athens",
         "homepage": "https://athens-plum.vercel.app",
-        "description": "Production TypeScript full-stack platform deployed with automated CI checks.",
+        "description": "24/7 Emergency Dispatch Portal built with Next.js App Router, Twilio HMAC missed-call webhooks & Resend/Telegram failover.",
         "language": "TypeScript",
         "stars": 0,
         "pushed_at": "2026-12-17",

@@ -55,7 +55,7 @@ STARK_LANG_COLORS = {
 
 CURATED_DESCRIPTIONS = {
     "OutboundOS": "Self-hosted autonomous multi-inbox cold outreach & deliverability OS (FastAPI, SQLite WAL, multi-LLM).",
-    "athens": "Production TypeScript full-stack platform deployed with automated CI checks.",
+    "athens": "24/7 Emergency Dispatch Portal built with Next.js App Router, Twilio HMAC missed-call webhooks & Resend/Telegram failover.",
     "Ai-interviewer-opensource": "Voice-to-voice AI interviewer streaming raw WebM audio to Gemini + PostgreSQL persistence.",
     "RAG-AI-AGENT": "Event-driven distributed RAG pipeline with FastAPI, Inngest async retries, and Qdrant vector DB.",
     "AI-AGENT-CLI-CODING": "Autonomous ReAct CLI coding agent with sandboxed file/execution tools and 10-model failover.",
