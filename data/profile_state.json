@@ -2,10 +2,10 @@
   "username": "ansh1325",
   "leetcode_username": "ansh1325",
   "codeforces_handle": "anshtiwarisocial",
-  "last_updated_utc": "2026-12-20 15:23 UTC",
+  "last_updated_utc": "2026-12-20 15:25 UTC",
   "github": {
-    "contributions_1y": 597,
-    "total_commits_1y": 522,
+    "contributions_1y": 603,
+    "total_commits_1y": 528,
     "total_prs": 2,
     "total_issues": 0,
     "total_stars": 1,
@@ -53,16 +53,6 @@
     ],
     "recent_repos": [
       {
-        "name": "Ai-interviewer-opensource",
-        "url": "https://github.com/ansh1325/Ai-interviewer-opensource",
-        "homepage": "https://ai-interviewer-opensource.vercel.app",
-        "description": "Voice-to-voice AI interviewer streaming raw WebM audio to Gemini + PostgreSQL persistence.",
-        "language": "TypeScript",
-        "stars": 0,
-        "pushed_at": "2026-12-20",
-        "release": ""
-      },
-      {
         "name": "OutboundOS",
         "url": "https://github.com/ansh1325/OutboundOS",
         "homepage": "",
@@ -73,33 +63,23 @@
         "release": "v1.0.0"
       },
       {
+        "name": "stream",
+        "url": "https://github.com/ansh1325/stream",
+        "homepage": "",
+        "description": "Real-time WebRTC video calling & chat language-exchange platform (React 19, Express, MongoDB).",
+        "language": "JavaScript",
+        "stars": 0,
+        "pushed_at": "2026-12-20",
+        "release": ""
+      },
+      {
         "name": "athens",
         "url": "https://github.com/ansh1325/athens",
         "homepage": "https://athens-plum.vercel.app",
         "description": "24/7 Emergency Dispatch Portal built with Next.js App Router, Twilio HMAC missed-call webhooks & Resend/Telegram failover.",
         "language": "TypeScript",
         "stars": 0,
-        "pushed_at": "2026-12-17",
-        "release": ""
-      },
-      {
-        "name": "Cloud-Harness-Project",
-        "url": "https://github.com/ansh1325/Cloud-Harness-Project",
-        "homepage": "",
-        "description": "Cloud-native harness and automated orchestration framework in Python.",
-        "language": "Python",
-        "stars": 0,
-        "pushed_at": "2026-11-17",
-        "release": ""
-      },
-      {
-        "name": "Forward-Deployed-Engg",
-        "url": "https://github.com/ansh1325/Forward-Deployed-Engg",
-        "homepage": "",
-        "description": "Cold-chain logistics AI control tower powered by LangGraph, Pinecone, and read-only SQL views.",
-        "language": "Python",
-        "stars": 0,
-        "pushed_at": "2026-11-17",
+        "pushed_at": "2026-12-20",
         "release": ""
       },
       {
@@ -109,7 +89,27 @@
         "description": "Multi-agent orchestration platform (Meta Global AI Developer Hackathon build).",
         "language": "Python",
         "stars": 0,
-        "pushed_at": "2026-11-12",
+        "pushed_at": "2026-12-20",
+        "release": ""
+      },
+      {
+        "name": "AI-AGENT-CLI-CODING",
+        "url": "https://github.com/ansh1325/AI-AGENT-CLI-CODING",
+        "homepage": "",
+        "description": "Autonomous ReAct CLI coding agent with sandboxed file/execution tools and 10-model failover.",
+        "language": "Python",
+        "stars": 0,
+        "pushed_at": "2026-12-20",
+        "release": ""
+      },
+      {
+        "name": "RAG-AI-AGENT",
+        "url": "https://github.com/ansh1325/RAG-AI-AGENT",
+        "homepage": "",
+        "description": "Event-driven distributed RAG pipeline with FastAPI, Inngest async retries, and Qdrant vector DB.",
+        "language": "Python",
+        "stars": 0,
+        "pushed_at": "2026-12-20",
         "release": ""
       }
     ]
