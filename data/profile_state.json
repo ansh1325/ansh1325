@@ -4,50 +4,50 @@
   "codeforces_handle": "anshtiwarisocial",
   "last_updated_utc": "2026-12-20 18:30 UTC",
   "github": {
-    "contributions_1y": 603,
-    "total_commits_1y": 528,
+    "contributions_1y": 604,
+    "total_commits_1y": 489,
     "total_prs": 2,
     "total_issues": 0,
     "total_stars": 1,
     "followers": 0,
-    "public_repos": 42,
+    "public_repos": 40,
     "current_streak": 22,
     "longest_streak": 28,
     "languages": [
       {
         "name": "Python",
-        "bytes": 3752527,
-        "pct": 65.8,
+        "bytes": 3683039,
+        "pct": 73.1,
         "color": "#00E5FF"
       },
       {
         "name": "HTML",
-        "bytes": 1116142,
-        "pct": 19.6,
+        "bytes": 805415,
+        "pct": 16.0,
         "color": "#F97316"
       },
       {
-        "name": "JavaScript",
-        "bytes": 361243,
-        "pct": 6.3,
-        "color": "#D4AF37"
-      },
-      {
         "name": "TypeScript",
-        "bytes": 356432,
-        "pct": 6.3,
+        "bytes": 296325,
+        "pct": 5.9,
         "color": "#38BDF8"
       },
       {
+        "name": "JavaScript",
+        "bytes": 164218,
+        "pct": 3.3,
+        "color": "#D4AF37"
+      },
+      {
         "name": "CSS",
-        "bytes": 74878,
-        "pct": 1.3,
+        "bytes": 52106,
+        "pct": 1.0,
         "color": "#A855F7"
       },
       {
         "name": "C",
         "bytes": 23204,
-        "pct": 0.4,
+        "pct": 0.5,
         "color": "#555555"
       }
     ],
@@ -60,7 +60,7 @@
         "language": "Python",
         "stars": 1,
         "pushed_at": "2026-12-20",
-        "release": ""
+        "release": "v1.0.0"
       },
       {
         "name": "stream",

@@ -43,7 +43,7 @@ B.Tech Computer Science Engineering student (`Class of 2028`) focused on **Auton
 <!-- STARK_MISSIONS:START -->
 | Repository | Stack | Live / Release | Summary | Updated |
 | :--- | :--- | :--- | :--- | :---: |
-| [**`OutboundOS`**](https://github.com/ansh1325/OutboundOS) | `Python` | ★ 1 | Self-hosted multi-inbox cold outreach & deliverability OS with asyncio cadences, DNS/SPF/DMA... | `2026-12-20` |
+| [**`OutboundOS`**](https://github.com/ansh1325/OutboundOS) | `Python` | `v1.0.0` · ★ 1 | Self-hosted multi-inbox cold outreach & deliverability OS with asyncio cadences, DNS/SPF/DMA... | `2026-12-20` |
 | [**`stream`**](https://github.com/ansh1325/stream) | `JavaScript` | [Live Demo](https://stream-z290.onrender.com/) | Real-time 1-on-1 WebRTC video calling & chat language-exchange app built with React 19, Expr... | `2026-12-20` |
 | [**`athens`**](https://github.com/ansh1325/athens) | `TypeScript` | [Live Demo](https://athens-plum.vercel.app/) | 24/7 Emergency Dispatch Portal built with Next.js App Router, Twilio HMAC missed-call webhoo... | `2026-12-20` |
 | [**`ORCHESTRATOR`**](https://github.com/ansh1325/ORCHESTRATOR) | `Python` | Source Ready | Hierarchical multi-agent cognitive OS (6-stage DAG + 80 MCP tools + 209 tests) built for the... | `2026-12-20` |
