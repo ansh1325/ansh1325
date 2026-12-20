@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 62" width="100%" role="img" aria-label="Ansh Tiwari - Mark LXXXV Footer">
+  <defs>
+    <linearGradient id="fGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#050914"/>
+      <stop offset="50%" stop-color="#0B1324"/>
+      <stop offset="100%" stop-color="#18090F"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="1076" height="58" rx="14" fill="url(#fGrad)" stroke="#1E293B" stroke-width="1.5"/>
+  <path d="M 14 26 L 14 12 L 42 12" fill="none" stroke="#D4AF37" stroke-width="2"/>
+  <path d="M 1038 50 L 1066 50 L 1066 36" fill="none" stroke="#DC2626" stroke-width="2"/>
+  <circle cx="44" cy="31" r="4.5" fill="#00E5FF">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1036" cy="31" r="4.5" fill="#D4AF37">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="540" y="36" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#7DD3FC" letter-spacing="1.6">MARK LXXXV  //  ANSH TIWARI (@ANSH1325)  ·  AI AGENTS  ·  FULL-STACK  ·  CLOUD &amp; DEVOPS</text>
+</svg>

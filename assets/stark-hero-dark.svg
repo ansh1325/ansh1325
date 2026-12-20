@@ -1,0 +1,229 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 340" width="100%" role="img" aria-label="Ansh Tiwari - Mark LXXXV Stark HUD">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050914"/>
+      <stop offset="56%" stop-color="#0B1324"/>
+      <stop offset="100%" stop-color="#18090F"/>
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#D4AF37" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#DC2626" stop-opacity="0.65"/>
+      <animateTransform attributeName="gradientTransform" type="rotate" from="0 0.5 0.5" to="360 0.5 0.5" dur="16s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <radialGradient id="arcGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.48"/>
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="chestCoreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="45%" stop-color="#F59E0B"/>
+      <stop offset="75%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+
+    <linearGradient id="goldGradLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#991B1B"/>
+      <stop offset="55%" stop-color="#B45309"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+
+    <linearGradient id="armorGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#DC2626"/>
+      <stop offset="55%" stop-color="#991B1B"/>
+      <stop offset="100%" stop-color="#450A0A"/>
+    </linearGradient>
+
+    <linearGradient id="faceplateGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="48%" stop-color="#EAB308"/>
+      <stop offset="100%" stop-color="#A16207"/>
+    </linearGradient>
+
+    <linearGradient id="visorBeam" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00E5FF" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="hudGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#00E5FF" stroke-width="0.45" stroke-opacity="0.08"/>
+    </pattern>
+
+    <clipPath id="hudCircleClip">
+      <circle cx="166" cy="170" r="142"/>
+    </clipPath>
+  </defs>
+
+  <!-- Chassis Background -->
+  <rect x="2" y="2" width="1076" height="336" rx="18" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="2"/>
+  <rect x="10" y="10" width="1060" height="320" rx="14" fill="url(#hudGrid)"/>
+
+  <!-- Mark LXXXV Armor Corner Plates -->
+  <path d="M 18 48 L 18 18 L 64 18" fill="none" stroke="#D4AF37" stroke-width="2.6"/>
+  <circle cx="18" cy="18" r="2.6" fill="#FDE68A"/>
+  <path d="M 1016 18 L 1062 18 L 1062 48" fill="none" stroke="#D4AF37" stroke-width="2.6"/>
+  <circle cx="1062" cy="18" r="2.6" fill="#FDE68A"/>
+  <path d="M 18 292 L 18 322 L 64 322" fill="none" stroke="#DC2626" stroke-width="2.6"/>
+  <path d="M 1016 322 L 1062 322 L 1062 292" fill="none" stroke="#DC2626" stroke-width="2.6"/>
+
+  <!-- Vertical Conduit Separator with Animated Energy Pulse -->
+  <line x1="322" y1="28" x2="322" y2="312" stroke="#00E5FF" stroke-opacity="0.22" stroke-width="1.2" stroke-dasharray="5 6"/>
+  <circle cx="322" cy="36" r="2.6" fill="#00E5FF">
+    <animate attributeName="cy" values="36;304;36" dur="5.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="5.2s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- LEFT WING: IRON MAN MARK LXXXV HELMET & CHEST ARC REACTOR -->
+  <circle cx="166" cy="170" r="140" fill="url(#arcGlow)">
+    <animate attributeName="r" values="128;146;128" dur="3.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.65;1;0.65" dur="3.4s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Triple Counter-Rotating J.A.R.V.I.S. Holographic HUD Rings -->
+  <g>
+    <circle cx="166" cy="170" r="134" fill="none" stroke="#D4AF37" stroke-width="1.2" stroke-opacity="0.62" stroke-dasharray="24 12 4 12"/>
+    <animateTransform attributeName="transform" type="rotate" from="0 166 170" to="360 166 170" dur="32s" repeatCount="indefinite"/>
+  </g>
+  <g>
+    <circle cx="166" cy="170" r="121" fill="none" stroke="#00E5FF" stroke-width="1.5" stroke-opacity="0.54" stroke-dasharray="42 14 10 14"/>
+    <animateTransform attributeName="transform" type="rotate" from="360 166 170" to="0 166 170" dur="20s" repeatCount="indefinite"/>
+  </g>
+  <g>
+    <circle cx="166" cy="170" r="108" fill="none" stroke="#DC2626" stroke-width="1.2" stroke-opacity="0.46" stroke-dasharray="16 20">
+      <animate attributeName="stroke-opacity" values="0.25;0.7;0.25" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <animateTransform attributeName="transform" type="rotate" from="0 166 170" to="360 166 170" dur="15s" repeatCount="indefinite"/>
+  </g>
+  <!-- Orbiting Stark Sensor Nodes -->
+  <g>
+    <circle cx="166" cy="36" r="3.2" fill="#00E5FF"/>
+    <circle cx="287" cy="170" r="2.8" fill="#D4AF37"/>
+    <circle cx="58" cy="170" r="2.8" fill="#DC2626"/>
+    <animateTransform attributeName="transform" type="rotate" from="0 166 170" to="360 166 170" dur="11s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- Armor Pauldrons & Chestplate -->
+  <path d="M 88 262 L 116 218 L 216 218 L 244 262 L 220 282 L 112 282 Z"
+        fill="url(#armorGrad)" fill-opacity="0.78" stroke="#D4AF37" stroke-opacity="0.82" stroke-width="1.5"/>
+  <path d="M 102 254 L 124 226 L 208 226 L 230 254"
+        fill="none" stroke="#FDE68A" stroke-opacity="0.45" stroke-width="1"/>
+
+  <!-- Sculpted Mark LXXXV Crimson Outer Helmet -->
+  <path d="M 118 68 L 138 46 L 194 46 L 214 68 L 222 126 L 206 188 L 186 210 L 146 210 L 126 188 L 110 126 Z"
+        fill="url(#armorGrad)" stroke="#FDE68A" stroke-opacity="0.88" stroke-width="1.8"/>
+  <!-- Temple Bevel Lines & Ear Sensor Pods -->
+  <path d="M 114 114 L 106 122 L 106 154 L 115 162" fill="#450A0A" stroke="#D4AF37" stroke-width="1.2"/>
+  <path d="M 218 114 L 226 122 L 226 154 L 217 162" fill="#450A0A" stroke="#D4AF37" stroke-width="1.2"/>
+  <path d="M 122 80 L 136 62 M 210 80 L 196 62" stroke="#FDE68A" stroke-opacity="0.45" stroke-width="1.4"/>
+
+  <!-- Signature Metallic Gold Mark LXXXV Faceplate -->
+  <path d="M 135 64 L 151 64 L 155 86 L 177 86 L 181 64 L 197 64 L 205 118 L 196 156 L 184 162 L 180 196 L 152 196 L 148 162 L 136 156 L 127 118 Z"
+        fill="url(#faceplateGrad)" stroke="#451A03" stroke-width="1.4"/>
+  <!-- Cheekbone & Brow Sculpting Lines -->
+  <path d="M 134 128 L 148 148 L 153 174 M 198 128 L 184 148 L 179 174"
+        fill="none" stroke="#451A03" stroke-opacity="0.55" stroke-width="1.1"/>
+  <path d="M 155 178 L 177 178" stroke="#451A03" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- Animated Glowing Arc-Cyan Optical Lenses -->
+  <polygon points="131,111 159,119 154,127 134,120" fill="#081224" stroke="#00E5FF" stroke-width="1.1"/>
+  <polygon points="133,113 157,119.5 153,125 135,119" fill="#00E5FF">
+    <animate attributeName="opacity" values="0.72;1;0.72" dur="2.2s" repeatCount="indefinite"/>
+  </polygon>
+  <polygon points="201,111 173,119 178,127 198,120" fill="#081224" stroke="#00E5FF" stroke-width="1.1"/>
+  <polygon points="199,113 175,119.5 179,125 197,119" fill="#00E5FF">
+    <animate attributeName="opacity" values="0.72;1;0.72" dur="2.2s" repeatCount="indefinite"/>
+  </polygon>
+
+  <!-- Sweeping Holographic Visor Scan Beam Over Suit -->
+  <g clip-path="url(#hudCircleClip)">
+    <rect x="24" y="40" width="284" height="22" fill="url(#visorBeam)">
+      <animate attributeName="y" values="36;286;36" dur="5.8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Animated Spinning-Turbine Mark LXXXV Chest Arc Reactor -->
+  <circle cx="166" cy="250" r="30" fill="url(#chestCoreGlow)">
+    <animate attributeName="r" values="23;32;23" dur="2.1s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.55;0.95;0.55" dur="2.1s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="166" cy="250" r="24" fill="#04101E" stroke="#D4AF37" stroke-width="2"/>
+  <circle cx="166" cy="250" r="20" fill="none" stroke="#00E5FF" stroke-width="1.1" stroke-opacity="0.55">
+    <animate attributeName="r" values="16;27;16" dur="2.1s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-opacity" values="0.9;0.05;0.9" dur="2.1s" repeatCount="indefinite"/>
+  </circle>
+  <g>
+    <line x1="177.0" y1="250.0" x2="183.5" y2="250.0" stroke="#00E5FF" stroke-width="2.1" stroke-linecap="round"/>
+        <line x1="174.9" y1="256.47" x2="180.16" y2="260.29" stroke="#00E5FF" stroke-width="2.1" stroke-linecap="round"/>
+        <line x1="169.4" y1="260.46" x2="171.41" y2="266.64" stroke="#00E5FF" stroke-width="2.1" stroke-linecap="round"/>
+        <line x1="162.6" y1="260.46" x2="160.59" y2="266.64" stroke="#00E5FF" stroke-width="2.1" stroke-linecap="round"/>
+        <line x1="157.1" y1="256.47" x2="151.84" y2="260.29" stroke="#00E5FF" stroke-width="2.1" stroke-linecap="round"/>
+        <line x1="155.0" y1="250.0" x2="148.5" y2="250.0" stroke="#00E5FF" stroke-width="2.1" stroke-linecap="round"/>
+        <line x1="157.1" y1="243.53" x2="151.84" y2="239.71" stroke="#00E5FF" stroke-width="2.1" stroke-linecap="round"/>
+        <line x1="162.6" y1="239.54" x2="160.59" y2="233.36" stroke="#00E5FF" stroke-width="2.1" stroke-linecap="round"/>
+        <line x1="169.4" y1="239.54" x2="171.41" y2="233.36" stroke="#00E5FF" stroke-width="2.1" stroke-linecap="round"/>
+        <line x1="174.9" y1="243.53" x2="180.16" y2="239.71" stroke="#00E5FF" stroke-width="2.1" stroke-linecap="round"/>
+    <animateTransform attributeName="transform" type="rotate" from="0 166 250" to="360 166 250" dur="9s" repeatCount="indefinite"/>
+  </g>
+  <circle cx="166" cy="250" r="12" fill="#04101E" stroke="#D4AF37" stroke-width="1.2"/>
+  <polygon points="166,241 174.5,256 157.5,256" fill="#04101E" stroke="#00E5FF" stroke-width="2.2">
+    <animate attributeName="opacity" values="0.78;1;0.78" dur="2.1s" repeatCount="indefinite"/>
+  </polygon>
+  <circle cx="166" cy="251.5" r="3.2" fill="#E0F7FA"/>
+
+  <!-- RIGHT WING: STARK COMMAND HEADER, TITLE & 4 SPEC CARDS -->
+  <rect x="352" y="28" width="374" height="26" rx="6" fill="#07182B" stroke="#00E5FF" stroke-opacity="0.45"/>
+  <circle cx="368" cy="41" r="4" fill="#00E5FF">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.7s" repeatCount="indefinite"/>
+  </circle>
+  <text x="380" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.2" font-weight="700" fill="#7DD3FC" letter-spacing="1.1">STARK OS // MARK LXXXV · CSE '28</text>
+  <text x="1044" y="45" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#94A3B8">LUCKNOW, INDIA · ONLINE</text>
+
+  <!-- Main Metallic Display Name -->
+  <text x="352" y="110" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="48" font-weight="900" fill="url(#goldGrad)" letter-spacing="2.2">ANSH TIWARI</text>
+  <rect x="352" y="122" width="692" height="2.2" fill="#00E5FF" fill-opacity="0.32"/>
+  <rect x="352" y="122" width="130" height="2.2" fill="#00E5FF" fill-opacity="0.9">
+    <animate attributeName="x" values="352;914;352" dur="4.8s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Rotating Engineering Title -->
+  <text x="352" y="152" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="700" fill="#00E5FF" letter-spacing="1.2" opacity="1">AI &amp; AGENTIC SYSTEMS ENGINEER<animate attributeName="opacity" keyTimes="0;0.30;0.333;0.967;1" values="1;1;0;0;1" dur="9s" repeatCount="indefinite"/></text>
+    <text x="352" y="152" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="700" fill="#00E5FF" letter-spacing="1.2" opacity="0">FULL-STACK SOFTWARE ENGINEER<animate attributeName="opacity" keyTimes="0;0.30;0.333;0.633;0.667;1" values="0;0;1;1;0;0" dur="9s" repeatCount="indefinite"/></text>
+    <text x="352" y="152" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="700" fill="#00E5FF" letter-spacing="1.2" opacity="0">CLOUD &amp; DEVOPS SYSTEMS BUILDER<animate attributeName="opacity" keyTimes="0;0.633;0.667;0.967;1" values="0;0;1;1;0" dur="9s" repeatCount="indefinite"/></text>
+
+  <!-- Engineering Mission & Quick Stack Summary -->
+  <text x="352" y="177" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#E2E8F0">Autonomous AI Agents · Event-Driven RAG · Multimodal Voice AI · Full-Stack Web</text>
+  <text x="352" y="199" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.8" fill="#94A3B8">Python · TypeScript · C++ · React 19 · Next.js · FastAPI · PostgreSQL · Qdrant · Docker · K8s</text>
+
+  <!-- Bottom 4 Stark Spec Modules (Zero Weak Metrics — 100% Real Engineering Firepower) -->
+  <g transform="translate(352, 220)">
+    <rect x="0" y="0" width="164" height="74" rx="10" fill="#0A1222" stroke="#00E5FF" stroke-opacity="0.45" stroke-width="1.2"/>
+    <text x="14" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#7DD3FC" letter-spacing="0.8">AGENTIC AI &amp; RAG</text>
+    <text x="14" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="800" fill="#F8FAFC">ReAct · MCP</text>
+    <text x="14" y="63" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#94A3B8">LangGraph · Qdrant</text>
+
+    <rect x="176" y="0" width="164" height="74" rx="10" fill="#0A1222" stroke="#D4AF37" stroke-opacity="0.52" stroke-width="1.2"/>
+    <text x="190" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#D4AF37" letter-spacing="0.8">FULL-STACK WEB</text>
+    <text x="190" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="800" fill="#F8FAFC">React 19 · API</text>
+    <text x="190" y="63" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#94A3B8">Next.js · FastAPI</text>
+
+    <rect x="352" y="0" width="164" height="74" rx="10" fill="#0A1222" stroke="#DC2626" stroke-opacity="0.52" stroke-width="1.2"/>
+    <text x="366" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#DC2626" letter-spacing="0.8">CLOUD &amp; DEVOPS</text>
+    <text x="366" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="800" fill="#F8FAFC">Docker · K8s</text>
+    <text x="366" y="63" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#94A3B8">Terraform · CI/CD</text>
+
+    <rect x="528" y="0" width="164" height="74" rx="10" fill="#0A1222" stroke="#10B981" stroke-opacity="0.48" stroke-width="1.2"/>
+    <text x="542" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#10B981" letter-spacing="0.8">CERTIFICATIONS</text>
+    <text x="542" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="800" fill="#F8FAFC">Oracle · 100x</text>
+    <text x="542" y="63" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#94A3B8">Agentic AI · DevOps</text>
+  </g>
+</svg>
