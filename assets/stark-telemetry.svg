@@ -10,10 +10,10 @@
     </style>
   </defs>
 
-  <!-- Left Panel: GitHub Combat Diagnostics -->
+  <!-- Left Panel: GitHub Telemetry -->
   <rect x="2" y="2" width="486" height="261" rx="14" fill="url(#panelBg)" stroke="#00E5FF" stroke-opacity="0.35" stroke-width="1.6"/>
   <path d="M 16 32 L 16 14 L 40 14" fill="none" stroke="#D4AF37" stroke-width="2"/>
-  <text x="24" y="34" class="mono" font-size="12" font-weight="700" fill="#00E5FF" letter-spacing="1.2">STARK DIAGNOSTICS // GITHUB METRICS</text>
+  <text x="24" y="34" class="mono" font-size="12" font-weight="700" fill="#00E5FF" letter-spacing="1.2">GITHUB TELEMETRY // @ANSH1325</text>
   <line x1="24" y1="46" x2="464" y2="46" stroke="#1E293B" stroke-width="1"/>
 
   <g transform="translate(26, 68)">
@@ -30,24 +30,24 @@
     <text x="285" y="103" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="#FDE68A">1 stars / 2 PRs</text>
 
     <text x="0" y="132" class="sans" font-size="13" fill="#94A3B8">Public Source Repositories</text>
-    <text x="285" y="132" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="#F8FAFC">49</text>
+    <text x="285" y="132" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="#F8FAFC">42</text>
 
-    <text x="0" y="164" class="mono" font-size="10.5" fill="#64748B">SOURCE: GITHUB GRAPHQL API (NO CACHE DECAY)</text>
+    <text x="0" y="164" class="mono" font-size="10.5" fill="#64748B">LIVE VIA GITHUB GRAPHQL API</text>
   </g>
 
-  <!-- Stark Power Gauge -->
+  <!-- Activity Index Gauge -->
   <g transform="translate(402, 146)">
     <circle cx="0" cy="0" r="42" fill="none" stroke="#1E293B" stroke-width="8"/>
     <circle cx="0" cy="0" r="42" fill="none" stroke="#D4AF37" stroke-width="8" stroke-linecap="round"
             stroke-dasharray="190.0 263.9" transform="rotate(-90)"/>
     <text x="0" y="8" text-anchor="middle" class="mono" font-size="25" font-weight="800" fill="#F8FAFC">A</text>
-    <text x="0" y="64" text-anchor="middle" class="mono" font-size="9.5" fill="#D4AF37" letter-spacing="0.8">ARMOR RATING</text>
+    <text x="0" y="64" text-anchor="middle" class="mono" font-size="9.5" fill="#D4AF37" letter-spacing="0.8">ACTIVITY</text>
   </g>
 
   <!-- Right Panel: Clean Language Matrix -->
   <rect x="506" y="2" width="492" height="261" rx="14" fill="url(#panelBg)" stroke="#D4AF37" stroke-opacity="0.38" stroke-width="1.6"/>
   <path d="M 960 14 L 984 14 L 984 32" fill="none" stroke="#00E5FF" stroke-width="2"/>
-  <text x="530" y="34" class="mono" font-size="12" font-weight="700" fill="#FDE68A" letter-spacing="1.2">WEAPON MATRIX // CORE CODE LANGUAGES</text>
+  <text x="530" y="34" class="mono" font-size="12" font-weight="700" fill="#FDE68A" letter-spacing="1.2">LANGUAGES // PRODUCTION SOURCE</text>
   <line x1="530" y1="46" x2="965" y2="46" stroke="#1E293B" stroke-width="1"/>
   <text x="530" y="74" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">Python</text>
     <text x="965" y="74" text-anchor="end" class="mono" font-size="11.5" fill="#94A3B8">65.8%</text>

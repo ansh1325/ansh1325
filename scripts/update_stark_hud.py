@@ -489,37 +489,37 @@ def render_hero_svg(state: Dict[str, Any]) -> str:
   <polygon points="150,201 163,225 137,225" fill="#07192D" stroke="#00E5FF" stroke-width="2.2" class="pulse"/>
   <circle cx="150" cy="217" r="4.5" fill="#E0F7FA" class="pulse"/>
 
-  <!-- Right Wing: J.A.R.V.I.S. Telemetry Header & Name -->
-  <rect x="322" y="28" width="335" height="24" rx="5" fill="#00E5FF" fill-opacity="0.09" stroke="#00E5FF" stroke-opacity="0.4"/>
+  <!-- Right Wing: Clean Stark Telemetry Header & Name -->
+  <rect x="322" y="28" width="290" height="24" rx="5" fill="#00E5FF" fill-opacity="0.09" stroke="#00E5FF" stroke-opacity="0.4"/>
   <circle cx="337" cy="40" r="4" fill="#00E5FF" class="blink"/>
-  <text x="348" y="44" class="mono" font-size="11.5" font-weight="700" fill="#7DD3FC" letter-spacing="1.2">J.A.R.V.I.S. HUD // SYSTEM ONLINE</text>
+  <text x="348" y="44" class="mono" font-size="11.5" font-weight="700" fill="#7DD3FC" letter-spacing="1.2">STARK HUD // SYSTEM ONLINE</text>
 
-  <text x="965" y="44" text-anchor="end" class="mono" font-size="10.5" fill="#94A3B8">AUTO-SYNC: {sync_str}</text>
+  <text x="965" y="44" text-anchor="end" class="mono" font-size="10.5" fill="#94A3B8">SYNC: {sync_str}</text>
 
   <text x="322" y="106" class="sans" font-size="44" font-weight="800" fill="url(#goldGrad)" letter-spacing="2">ANSH TIWARI</text>
   <rect x="322" y="118" width="643" height="2" fill="#00E5FF" fill-opacity="0.35" class="scan"/>
 
-  <text x="322" y="144" class="mono" font-size="14.5" font-weight="700" fill="#00E5FF" letter-spacing="1.1">AI SYSTEMS &amp; FULL-STACK ENGINEER  //  MARK LXXXV BUILD</text>
-  <text x="322" y="168" class="sans" font-size="14" fill="#CBD5E1">Autonomous AI Agents · Event-Driven RAG · Scalable TypeScript &amp; Python MVPs · B.Tech CSE '28</text>
-  <text x="322" y="189" class="sans" font-size="12.5" fill="#94A3B8">Oracle Certified in Agentic AI  |  100xDevs Web Dev + DevOps  |  Open to Client Sprints &amp; '28 Internships</text>
+  <text x="322" y="144" class="mono" font-size="14.5" font-weight="700" fill="#00E5FF" letter-spacing="1.1">AI SYSTEMS &amp; FULL-STACK ENGINEER</text>
+  <text x="322" y="168" class="sans" font-size="14" fill="#CBD5E1">Autonomous AI Agents · Event-Driven RAG · Real-Time Web Infrastructure · B.Tech CSE '28</text>
+  <text x="322" y="189" class="mono" font-size="12" fill="#94A3B8">Python · TypeScript · React · Next.js · FastAPI · PostgreSQL · Qdrant · Docker</text>
 
-  <!-- Bottom 4 HUD KPI Cards -->
+  <!-- Bottom 4 HUD KPI Cards (100% Real Engineering Metrics — Zero Begging) -->
   <g transform="translate(322, 210)">
     <rect x="0" y="0" width="150" height="60" rx="8" fill="#0B1324" stroke="#00E5FF" stroke-opacity="0.38"/>
     <text x="14" y="21" class="mono" font-size="10" fill="#7DD3FC" letter-spacing="0.8">1Y CONTRIBUTIONS</text>
     <text x="14" y="47" class="mono" font-size="22" font-weight="800" fill="#F8FAFC">{gh["contributions_1y"]}</text>
 
     <rect x="164" y="0" width="150" height="60" rx="8" fill="#0B1324" stroke="#D4AF37" stroke-opacity="0.45"/>
-    <text x="178" y="21" class="mono" font-size="10" fill="#FDE68A" letter-spacing="0.8">PUBLIC SYSTEMS</text>
-    <text x="178" y="47" class="mono" font-size="22" font-weight="800" fill="#F8FAFC">{gh["public_repos"]}</text>
+    <text x="178" y="21" class="mono" font-size="10" fill="#FDE68A" letter-spacing="0.8">1Y COMMITS</text>
+    <text x="178" y="47" class="mono" font-size="22" font-weight="800" fill="#F8FAFC">{gh["total_commits_1y"]}</text>
 
     <rect x="328" y="0" width="150" height="60" rx="8" fill="#0B1324" stroke="#00E5FF" stroke-opacity="0.38"/>
-    <text x="342" y="21" class="mono" font-size="10" fill="#7DD3FC" letter-spacing="0.8">LEETCODE SOLVED</text>
-    <text x="342" y="47" class="mono" font-size="22" font-weight="800" fill="#F8FAFC">{lc["solved_total"]}</text>
+    <text x="342" y="21" class="mono" font-size="10" fill="#7DD3FC" letter-spacing="0.8">ACTIVE REPOS</text>
+    <text x="342" y="47" class="mono" font-size="22" font-weight="800" fill="#F8FAFC">{gh["public_repos"]}</text>
 
     <rect x="492" y="0" width="151" height="60" rx="8" fill="#1A0B12" stroke="#EF4444" stroke-opacity="0.5"/>
-    <text x="506" y="21" class="mono" font-size="10" fill="#FCA5A5" letter-spacing="0.8">MISSION STATUS</text>
-    <text x="506" y="44" class="sans" font-size="13.5" font-weight="700" fill="#FDE68A">HIREABLE NOW</text>
+    <text x="506" y="21" class="mono" font-size="10" fill="#FCA5A5" letter-spacing="0.8">LONGEST STREAK</text>
+    <text x="506" y="47" class="mono" font-size="22" font-weight="800" fill="#FDE68A">{gh["longest_streak"]}d</text>
   </g>
 </svg>
 """
@@ -562,10 +562,10 @@ def render_telemetry_svg(state: Dict[str, Any]) -> str:
     </style>
   </defs>
 
-  <!-- Left Panel: GitHub Combat Diagnostics -->
+  <!-- Left Panel: GitHub Telemetry -->
   <rect x="2" y="2" width="486" height="261" rx="14" fill="url(#panelBg)" stroke="#00E5FF" stroke-opacity="0.35" stroke-width="1.6"/>
   <path d="M 16 32 L 16 14 L 40 14" fill="none" stroke="#D4AF37" stroke-width="2"/>
-  <text x="24" y="34" class="mono" font-size="12" font-weight="700" fill="#00E5FF" letter-spacing="1.2">STARK DIAGNOSTICS // GITHUB METRICS</text>
+  <text x="24" y="34" class="mono" font-size="12" font-weight="700" fill="#00E5FF" letter-spacing="1.2">GITHUB TELEMETRY // @ANSH1325</text>
   <line x1="24" y1="46" x2="464" y2="46" stroke="#1E293B" stroke-width="1"/>
 
   <g transform="translate(26, 68)">
@@ -584,22 +584,22 @@ def render_telemetry_svg(state: Dict[str, Any]) -> str:
     <text x="0" y="132" class="sans" font-size="13" fill="#94A3B8">Public Source Repositories</text>
     <text x="285" y="132" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="#F8FAFC">{gh["public_repos"]}</text>
 
-    <text x="0" y="164" class="mono" font-size="10.5" fill="#64748B">SOURCE: GITHUB GRAPHQL API (NO CACHE DECAY)</text>
+    <text x="0" y="164" class="mono" font-size="10.5" fill="#64748B">LIVE VIA GITHUB GRAPHQL API</text>
   </g>
 
-  <!-- Stark Power Gauge -->
+  <!-- Activity Index Gauge -->
   <g transform="translate(402, 146)">
     <circle cx="0" cy="0" r="{radius}" fill="none" stroke="#1E293B" stroke-width="8"/>
     <circle cx="0" cy="0" r="{radius}" fill="none" stroke="#D4AF37" stroke-width="8" stroke-linecap="round"
             stroke-dasharray="{dash_filled} {round(circ, 1)}" transform="rotate(-90)"/>
     <text x="0" y="8" text-anchor="middle" class="mono" font-size="25" font-weight="800" fill="#F8FAFC">{esc(grade)}</text>
-    <text x="0" y="64" text-anchor="middle" class="mono" font-size="9.5" fill="#D4AF37" letter-spacing="0.8">ARMOR RATING</text>
+    <text x="0" y="64" text-anchor="middle" class="mono" font-size="9.5" fill="#D4AF37" letter-spacing="0.8">ACTIVITY</text>
   </g>
 
   <!-- Right Panel: Clean Language Matrix -->
   <rect x="506" y="2" width="492" height="261" rx="14" fill="url(#panelBg)" stroke="#D4AF37" stroke-opacity="0.38" stroke-width="1.6"/>
   <path d="M 960 14 L 984 14 L 984 32" fill="none" stroke="#00E5FF" stroke-width="2"/>
-  <text x="530" y="34" class="mono" font-size="12" font-weight="700" fill="#FDE68A" letter-spacing="1.2">WEAPON MATRIX // CORE CODE LANGUAGES</text>
+  <text x="530" y="34" class="mono" font-size="12" font-weight="700" fill="#FDE68A" letter-spacing="1.2">LANGUAGES // PRODUCTION SOURCE</text>
   <line x1="530" y1="46" x2="965" y2="46" stroke="#1E293B" stroke-width="1"/>
   {langs_svg}
   <text x="530" y="247" class="mono" font-size="10" fill="#64748B">FILTERED: NON-NOTEBOOK PRODUCTION SOURCE ONLY</text>
@@ -618,15 +618,15 @@ def render_cp_svg(state: Dict[str, Any]) -> str:
     contest_str = (
         f'{lc["contest_rating"]} ({lc["contests_attended"]} contests)'
         if lc.get("contests_attended", 0) > 0
-        else "Targeting Knight (1,850+)"
+        else "SQL 50 & DSA Practice"
     )
     cf_str = (
         f'{cf["rating"]} ({cf["rank"]})'
         if int(cf.get("rating") or 0) > 0
-        else "Active Profile (anshtiwarisocial)"
+        else "anshtiwarisocial"
     )
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 205" width="100%" role="img" aria-label="LeetCode and Codeforces Readiness HUD">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 205" width="100%" role="img" aria-label="LeetCode and Credentials">
   <defs>
     <linearGradient id="cpBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#080D17"/>
@@ -640,7 +640,7 @@ def render_cp_svg(state: Dict[str, Any]) -> str:
 
   <!-- Left Panel: LeetCode Live Sync -->
   <rect x="2" y="2" width="590" height="201" rx="14" fill="url(#cpBg)" stroke="#D4AF37" stroke-opacity="0.38" stroke-width="1.6"/>
-  <text x="24" y="32" class="mono" font-size="12" font-weight="700" fill="#FDE68A" letter-spacing="1.2">LEETCODE // ALGORITHMIC COMBAT LOG (@{esc(LEETCODE_USER)})</text>
+  <text x="24" y="32" class="mono" font-size="12" font-weight="700" fill="#FDE68A" letter-spacing="1.2">LEETCODE // @{esc(LEETCODE_USER)}</text>
   <line x1="24" y1="44" x2="568" y2="44" stroke="#1E293B" stroke-width="1"/>
 
   <!-- Big Solved Ring -->
@@ -675,13 +675,13 @@ def render_cp_svg(state: Dict[str, Any]) -> str:
     <text x="0" y="60" class="mono" font-size="10" fill="#94A3B8">ACTIVE DAYS / STREAK</text>
     <text x="0" y="78" class="mono" font-size="14" font-weight="700" fill="#00E5FF">{lc["active_days"]}d / {lc["max_streak"]}d max</text>
 
-    <text x="0" y="108" class="mono" font-size="10" fill="#94A3B8">CONTEST STATUS</text>
+    <text x="0" y="108" class="mono" font-size="10" fill="#94A3B8">CURRENT FOCUS</text>
     <text x="0" y="124" class="sans" font-size="12" font-weight="700" fill="#FDE68A">{esc(contest_str)}</text>
   </g>
 
-  <!-- Right Panel: Verified Credentials & Codeforces -->
+  <!-- Right Panel: Credentials & Competitive Profiles -->
   <rect x="610" y="2" width="388" height="201" rx="14" fill="url(#cpBg)" stroke="#AA0505" stroke-opacity="0.55" stroke-width="1.6"/>
-  <text x="632" y="32" class="mono" font-size="12" font-weight="700" fill="#FCA5A5" letter-spacing="1.2">CLEARANCE &amp; VERIFIED CREDENTIALS</text>
+  <text x="632" y="32" class="mono" font-size="12" font-weight="700" fill="#FCA5A5" letter-spacing="1.2">CREDENTIALS &amp; PROFILES</text>
   <line x1="632" y1="44" x2="974" y2="44" stroke="#1E293B" stroke-width="1"/>
 
   <g transform="translate(632, 68)">
@@ -702,25 +702,19 @@ def render_cp_svg(state: Dict[str, Any]) -> str:
 
 
 def render_footer_svg() -> str:
-    return """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 92" width="100%" role="img" aria-label="Stark Industries Footer">
+    return """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 72" width="100%" role="img" aria-label="Footer">
   <defs>
     <linearGradient id="footBg" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#070B13"/>
-      <stop offset="50%" stop-color="#111827"/>
-      <stop offset="100%" stop-color="#18080D"/>
+      <stop offset="100%" stop-color="#111827"/>
     </linearGradient>
     <style>
       .mono { font-family: "JetBrains Mono", "Cascadia Code", Consolas, "SFMono-Regular", monospace; }
-      .sans { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
     </style>
   </defs>
-  <rect x="2" y="2" width="996" height="88" rx="12" fill="url(#footBg)" stroke="#1E293B" stroke-width="1.5"/>
-  <line x1="28" y1="22" x2="972" y2="22" stroke="#00E5FF" stroke-opacity="0.3" stroke-width="1"/>
-  <text x="500" y="50" text-anchor="middle" class="sans" font-size="14.5" font-weight="700" fill="#FDE68A" letter-spacing="0.6">
-    "SOMETIMES YOU GOTTA RUN BEFORE YOU CAN WALK." — LET'S SHIP YOUR NEXT SYSTEM.
-  </text>
-  <text x="500" y="72" text-anchor="middle" class="mono" font-size="11" fill="#7DD3FC">
-    STARK HUD AUTO-SYNC POWERED BY GITHUB ACTIONS · ZERO BROKEN THIRD-PARTY WIDGETS · ANSH TIWARI
+  <rect x="2" y="2" width="996" height="68" rx="12" fill="url(#footBg)" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="500" y="40" text-anchor="middle" class="mono" font-size="11.5" fill="#7DD3FC" letter-spacing="1">
+    STARK HUD // AUTO-SYNCED VIA GITHUB ACTIONS · ANSH TIWARI (@ANSH1325)
   </text>
 </svg>
 """
@@ -736,7 +730,7 @@ def update_readme_missions(state: Dict[str, Any]) -> None:
         return
 
     rows = [
-        "| Repository | Stack | Live / Release | Mission Brief | Updated |",
+        "| Repository | Stack | Live / Release | Summary | Updated |",
         "| :--- | :--- | :--- | :--- | :---: |",
     ]
     for r in state["github"].get("recent_repos", [])[:6]:
