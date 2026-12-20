@@ -1,72 +1,57 @@
 <div align="center">
 
-<img src="./assets/stark-hero.svg" alt="Ansh Tiwari — Stark HUD" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./light.svg">
+  <img src="./dark.svg" alt="Ansh Tiwari — AI Systems and Full-Stack Software Engineer">
+</picture>
 
 <br/><br/>
 
-[![Email](https://img.shields.io/badge/Email-anshtiwarisocial@gmail.com-111827?style=for-the-badge&logo=gmail&logoColor=FDE68A)](mailto:anshtiwarisocial@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-anshprogrammer-0B1324?style=for-the-badge&logo=linkedin&logoColor=00E5FF)](https://linkedin.com/in/anshprogrammer)
-[![LeetCode](https://img.shields.io/badge/LeetCode-ansh1325-0B1324?style=for-the-badge&logo=leetcode&logoColor=D4AF37)](https://leetcode.com/u/ansh1325/)
-[![Codeforces](https://img.shields.io/badge/Codeforces-anshtiwarisocial-0B1324?style=for-the-badge&logo=codeforces&logoColor=38BDF8)](https://codeforces.com/profile/anshtiwarisocial)
-[![X](https://img.shields.io/badge/X-@anshprogrammer-0B1324?style=for-the-badge&logo=x&logoColor=white)](https://x.com/anshprogrammer)
+[![GitHub](https://img.shields.io/badge/GitHub-ansh1325-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ansh1325)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-anshprogrammer-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/anshprogrammer)
+[![X](https://img.shields.io/badge/X-@anshprogrammer-111827?style=for-the-badge&logo=x&logoColor=white)](https://x.com/anshprogrammer)
+[![LeetCode](https://img.shields.io/badge/LeetCode-ansh1325-F59E0B?style=for-the-badge&logo=leetcode&logoColor=0F172A)](https://leetcode.com/u/ansh1325/)
+[![Codeforces](https://img.shields.io/badge/Codeforces-anshtiwarisocial-0284C7?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/anshtiwarisocial)
+[![Email](https://img.shields.io/badge/Email-anshtiwarisocial@gmail.com-DC2626?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anshtiwarisocial@gmail.com)
 
 </div>
 
 ---
 
-### `// Selected Systems & Architecture`
+### About
 
-B.Tech Computer Science Engineering student (`Class of 2028`) focused on **Autonomous AI Agents, Event-Driven RAG, and Real-Time Web Infrastructure** — handling retries, path sandboxing, async pipelines, and multi-provider failover cleanly in production.
+B.Tech Computer Science Engineering student (`Class of 2028`) building **autonomous AI agents, event-driven RAG pipelines, and full-stack web applications** with clean APIs, sandboxing, asynchronous execution, and production deployment discipline.
 
-| Domain | Engineering Focus | Repositories & Live Deployments |
+---
+
+### Technical Skills
+
+| Category | Skills & Technologies |
+| :--- | :--- |
+| **Languages** | `Python` · `TypeScript` · `JavaScript` · `C++` · `C` · `Java` · `SQL` · `HTML` · `CSS` |
+| **AI & Agentic Systems** | `AI Agents (ReAct Loop)` · `Function Calling` · `RAG` · `LangGraph` · `LlamaIndex` · `LangChain` · `Model Context Protocol (MCP)` · `Google GenAI SDK` · `OpenAI API` · `Multimodal Audio Streaming` · `Prompt Engineering` |
+| **Backend & Full-Stack** | `FastAPI` · `Node.js` · `Express.js` · `Bun` · `React 19` · `Next.js` · `Tailwind CSS` · `REST APIs` · `WebSockets` · `WebRTC` · `Server-Sent Events (SSE)` · `Prisma ORM` · `Mongoose` · `JWT` · `Turborepo` |
+| **Databases & Vector Search** | `PostgreSQL` · `Qdrant` · `Pinecone` · `MongoDB Atlas` · `SQLite (WAL Mode)` · `MySQL` · `MSSQL` |
+| **Cloud, DevOps & Testing** | `Docker` · `Kubernetes` · `Terraform` · `GitHub Actions (CI/CD)` · `Inngest` · `HashiCorp Nomad` · `Consul` · `Grafana Loki` · `Pytest` · `Unittest` · `Vercel` · `Render` · `Git` · `uv` |
+
+---
+
+### Featured Projects
+
+| Project | Architecture & Stack | Links |
 | :--- | :--- | :--- |
-| **Autonomous Agents & Tooling** | Multi-turn ReAct tool calling, path containment, SMTP/IMAP engines & multi-LLM failover | [**OutboundOS**](https://github.com/ansh1325/OutboundOS) · [**CLI AI Agent**](https://github.com/ansh1325/AI-AGENT-CLI-CODING) · [**Orchestrator**](https://github.com/ansh1325/ORCHESTRATOR) |
-| **Event-Driven RAG & Voice AI** | Asynchronous Inngest workflows, Qdrant `UUIDv5` deduplication & WebM audio streaming | [**Event-Driven RAG**](https://rag-pipeline-ai.streamlit.app/) · [**Voice AI Interviewer**](https://ai-interviewer-opensource.vercel.app/) · [**Cold-Chain AI**](https://github.com/ansh1325/Forward-Deployed-Engg) |
-| **Full-Stack Web & Dispatch** | React 19, Next.js App Router, PostgreSQL/Prisma, WebRTC, Twilio webhooks & Docker | [**Athens Dispatch**](https://athens-plum.vercel.app/) · [**Streamify**](https://stream-z290.onrender.com/) · [**CompIntel**](https://ai-signal-fullstack.vercel.app/) |
+| [**OutboundOS**](https://github.com/ansh1325/OutboundOS) | Self-hosted multi-inbox outbound & deliverability OS on `FastAPI`, `asyncio`, `SQLite (WAL)`, DNS/MX/SPF/DMARC guards & 7-LLM failover (`v1.0.0`) | [Code](https://github.com/ansh1325/OutboundOS) |
+| [**Voice-to-Voice AI Interviewer**](https://github.com/ansh1325/Ai-interviewer-opensource) | Single-hop multimodal WebM audio streaming with `React 19`, `TypeScript`, `Express`, `Bun`, `PostgreSQL`, `Prisma ORM` & `Turborepo` | [Live Demo](https://ai-interviewer-opensource.vercel.app/) · [Code](https://github.com/ansh1325/Ai-interviewer-opensource) |
+| [**Cloud-Native AI Coding Harness**](https://github.com/ansh1325/Cloud-Harness-Project) | Concurrent SWE coding-agent orchestrator with pre-warmed sandbox pools, AST analysis, `FastAPI` SSE streaming & `React` control plane | [Code](https://github.com/ansh1325/Cloud-Harness-Project) |
+| [**Event-Driven RAG Pipeline**](https://github.com/ansh1325/RAG-AI-AGENT) | Async `Inngest` PDF ingestion & semantic retrieval with `FastAPI`, `LlamaIndex`, `Qdrant` (`UUIDv5` deduplication) & `Gemini Embedding` | [Live Demo](https://rag-pipeline-ai.streamlit.app/) · [Code](https://github.com/ansh1325/RAG-AI-AGENT) |
+| [**Autonomous CLI Coding Agent**](https://github.com/ansh1325/AI-AGENT-CLI-CODING) | 20-turn ReAct CLI agent with `FunctionDeclaration` tooling, `os.path.abspath` containment sandboxing & 10-model fallback | [Cloud Sandbox](https://codespaces.new/ansh1325/AI-AGENT-CLI-CODING) · [Code](https://github.com/ansh1325/AI-AGENT-CLI-CODING) |
+| [**Athens 24/7 Dispatch Portal**](https://github.com/ansh1325/athens) | Mobile intake portal built with `Next.js App Router`, client canvas compression, `Twilio` HMAC webhooks & `Resend`/Telegram failover | [Live Demo](https://athens-plum.vercel.app/) · [Code](https://github.com/ansh1325/athens) |
+| [**Streamify**](https://github.com/ansh1325/stream) | Real-time 1-on-1 `WebRTC` video & chat language-exchange app with `React 19`, `Express`, `MongoDB` & `httpOnly` JWT auth | [Live Demo](https://stream-z290.onrender.com/) · [Code](https://github.com/ansh1325/stream) |
 
 ---
 
-### `// Engineering Telemetry (Auto-Synced)`
-
-<div align="center">
-  <img src="./assets/stark-telemetry.svg" alt="GitHub Telemetry and Language Breakdown" width="100%"/>
-  <br/><br/>
-  <img src="./assets/stark-cp-hud.svg" alt="LeetCode and Credentials Telemetry" width="100%"/>
-  <br/><br/>
-  <img src="./assets/stark-snake.svg" alt="Contribution Graph Snake" width="100%"/>
-</div>
-
----
-
-### `// Recent Repositories`
-
-<!-- STARK_MISSIONS:START -->
-| Repository | Stack | Live / Release | Summary | Updated |
-| :--- | :--- | :--- | :--- | :---: |
-| [**`OutboundOS`**](https://github.com/ansh1325/OutboundOS) | `Python` | ★ 1 | Self-hosted multi-inbox cold outreach & deliverability OS with asyncio cadences, DNS/SPF/DMA... | `2026-12-20` |
-| [**`stream`**](https://github.com/ansh1325/stream) | `JavaScript` | [Live Demo](https://stream-z290.onrender.com/) | Real-time 1-on-1 WebRTC video calling & chat language-exchange app built with React 19, Expr... | `2026-12-20` |
-| [**`athens`**](https://github.com/ansh1325/athens) | `TypeScript` | [Live Demo](https://athens-plum.vercel.app/) | 24/7 Emergency Dispatch Portal built with Next.js App Router, Twilio HMAC missed-call webhoo... | `2026-12-20` |
-| [**`ORCHESTRATOR`**](https://github.com/ansh1325/ORCHESTRATOR) | `Python` | Source Ready | Hierarchical multi-agent cognitive OS (6-stage DAG + 80 MCP tools + 209 tests) built for the... | `2026-12-20` |
-| [**`AI-AGENT-CLI-CODING`**](https://github.com/ansh1325/AI-AGENT-CLI-CODING) | `Python` | [Live Demo](https://codespaces.new/ansh1325/AI-AGENT-CLI-CODING) | Autonomous ReAct CLI coding agent with sandboxed file/execution tools, unittest verification... | `2026-12-20` |
-| [**`RAG-AI-AGENT`**](https://github.com/ansh1325/RAG-AI-AGENT) | `Python` | [Live Demo](https://rag-pipeline-ai.streamlit.app/) | Event-driven distributed RAG pipeline decoupling PDF ingestion & semantic retrieval via Fast... | `2026-12-20` |
-<!-- STARK_MISSIONS:END -->
-
----
-
-### `// Core Stack & Credentials`
-
-```yaml
-Languages:   Python | TypeScript | JavaScript | C++ | Java | SQL
-Backend/AI:  FastAPI | Node.js | Express | Bun | Inngest | Qdrant | LlamaIndex | LangGraph | MCP
-Frontend/DB: React 19 | Next.js | Tailwind CSS | PostgreSQL (Prisma) | MongoDB | SQLite (WAL) | WebRTC
-Infra/Ops:   Docker | Kubernetes | Terraform | GitHub Actions | HashiCorp Nomad | Grafana Loki
-```
+### Certifications & Verified Badges
 
 - **Oracle University** — [**Agentic AI Certified Foundations Associate**](https://catalog-education.oracle.com/pls/certview/sharebadge?id=B2914E910F591D80AC473977B032916790E7B540DA454D8A4741F003C71E7C53) *(Dec 2026 – Dec 2028)*
-- **100xDevs** — [**Web Dev + DevOps Bootcamp**](https://100xdevs.com/share-certificate/cmx7njpe000483n0olvict5no) *(Full-Stack Web, Docker, Kubernetes, Terraform, CI/CD)*
-
----
-
-<div align="center">
-  <img src="./assets/stark-footer.svg" alt="Ansh Tiwari — Auto-Synced Profile Footer" width="100%"/>
-</div>
+- **100xDevs** — [**Web Dev + DevOps Bootcamp**](https://100xdevs.com/share-certificate/cmx7njpe000483n0olvict5no) *(Dec 2026)*
