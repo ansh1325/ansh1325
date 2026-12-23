@@ -215,7 +215,6 @@ B.Tech Computer Science Engineering student (`Class of 2028`, SRMCEM Lucknow) bu
 
 - [![Oracle Certified](https://img.shields.io/badge/Oracle_University-Agentic_AI_Certified-F80000?style=flat-square)](https://catalog-education.oracle.com/pls/certview/sharebadge?id=B2914E910F591D80AC473977B032916790E7B540DA454D8A4741F003C71E7C53) **Agentic AI Certified Foundations Associate** *(Dec 2026 – Dec 2028 — MCP, LangChain, OpenAI Agents SDK, OCI AI Agents)*
 - [![100xDevs Certified](https://img.shields.io/badge/100xDevs-Web_Dev_%2B_DevOps_Bootcamp-0B1324?style=flat-square&logo=docker&logoColor=00E5FF)](https://100xdevs.com/share-certificate/cmx7njpe000483n0olvict5no) **Full-Stack Web + DevOps Bootcamp** *(Dec 2026 — TypeScript, Next.js, Node.js, PostgreSQL, Docker, Kubernetes, Terraform, CI/CD)*
-- [![GitHub Achievements](https://img.shields.io/badge/GitHub-Pull_Shark_%26_Quickdraw-0B1324?style=flat-square&logo=github&logoColor=D4AF37)](https://github.com/ansh1325?tab=achievements) **GitHub Profile Achievements** *(Pull Shark & Quickdraw unlocked cleanly via [`Cloud-Harness-Project`](https://github.com/ansh1325/Cloud-Harness-Project))*
 
 <br/>
 
