@@ -196,34 +196,34 @@
   </rect>
 
   <!-- Rotating Engineering Title -->
-  <text x="352" y="152" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="700" fill="#00E5FF" letter-spacing="1.2" opacity="1">AI &amp; AGENTIC SYSTEMS ENGINEER<animate attributeName="opacity" keyTimes="0;0.30;0.333;0.967;1" values="1;1;0;0;1" dur="9s" repeatCount="indefinite"/></text>
-    <text x="352" y="152" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="700" fill="#00E5FF" letter-spacing="1.2" opacity="0">FULL-STACK SOFTWARE ENGINEER<animate attributeName="opacity" keyTimes="0;0.30;0.333;0.633;0.667;1" values="0;0;1;1;0;0" dur="9s" repeatCount="indefinite"/></text>
-    <text x="352" y="152" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="700" fill="#00E5FF" letter-spacing="1.2" opacity="0">CLOUD &amp; DEVOPS SYSTEMS BUILDER<animate attributeName="opacity" keyTimes="0;0.633;0.667;0.967;1" values="0;0;1;1;0" dur="9s" repeatCount="indefinite"/></text>
+  <text x="352" y="152" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="700" fill="#00E5FF" letter-spacing="1.2" opacity="1">FULL-STACK &amp; AGENTIC AI ENGINEER<animate attributeName="opacity" calcMode="discrete" keyTimes="0;0.333;0.667" values="1;0;0" dur="9s" repeatCount="indefinite"/></text>
+    <text x="352" y="152" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="700" fill="#00E5FF" letter-spacing="1.2" opacity="0">DISTRIBUTED AI &amp; CLOUD SYSTEMS<animate attributeName="opacity" calcMode="discrete" keyTimes="0;0.333;0.667" values="0;1;0" dur="9s" repeatCount="indefinite"/></text>
+    <text x="352" y="152" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="700" fill="#00E5FF" letter-spacing="1.2" opacity="0">END-TO-END SOFTWARE ENGINEER<animate attributeName="opacity" calcMode="discrete" keyTimes="0;0.333;0.667" values="0;0;1" dur="9s" repeatCount="indefinite"/></text>
 
   <!-- Engineering Mission & Quick Stack Summary -->
-  <text x="352" y="177" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#E2E8F0">Autonomous AI Agents · Event-Driven RAG · Multimodal Voice AI · Full-Stack Web</text>
-  <text x="352" y="199" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.8" fill="#94A3B8">Python · TypeScript · C++ · React 19 · Next.js · FastAPI · PostgreSQL · Qdrant · Docker · K8s</text>
+  <text x="352" y="177" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#E2E8F0">Full-Stack Engineering · Agentic AI Systems · Multimodal Voice AI · Cloud &amp; DevOps</text>
+  <text x="352" y="199" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.8" fill="#94A3B8">Python · TypeScript · C++ · Distributed Systems · RAG Pipelines · Cloud Infrastructure</text>
 
-  <!-- Bottom 4 Stark Spec Modules (Zero Weak Metrics — 100% Real Engineering Firepower) -->
+  <!-- Bottom 4 Stark Spec Modules (Zero Weak Metrics — Broad Engineering Domains) -->
   <g transform="translate(352, 220)">
     <rect x="0" y="0" width="164" height="74" rx="10" fill="#0A1222" stroke="#00E5FF" stroke-opacity="0.45" stroke-width="1.2"/>
-    <text x="14" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#7DD3FC" letter-spacing="0.8">AGENTIC AI &amp; RAG</text>
-    <text x="14" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="800" fill="#F8FAFC">ReAct · MCP</text>
-    <text x="14" y="63" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#94A3B8">LangGraph · Qdrant</text>
+    <text x="14" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#7DD3FC" letter-spacing="0.8">AI &amp; AGENTS</text>
+    <text x="14" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="800" fill="#F8FAFC">Agentic AI</text>
+    <text x="14" y="63" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#94A3B8">RAG · Multimodal AI</text>
 
     <rect x="176" y="0" width="164" height="74" rx="10" fill="#0A1222" stroke="#D4AF37" stroke-opacity="0.52" stroke-width="1.2"/>
-    <text x="190" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#D4AF37" letter-spacing="0.8">FULL-STACK WEB</text>
-    <text x="190" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="800" fill="#F8FAFC">React 19 · API</text>
-    <text x="190" y="63" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#94A3B8">Next.js · FastAPI</text>
+    <text x="190" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#D4AF37" letter-spacing="0.8">FULL-STACK</text>
+    <text x="190" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="800" fill="#F8FAFC">Web &amp; Systems</text>
+    <text x="190" y="63" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#94A3B8">SaaS · Realtime APIs</text>
 
     <rect x="352" y="0" width="164" height="74" rx="10" fill="#0A1222" stroke="#DC2626" stroke-opacity="0.52" stroke-width="1.2"/>
-    <text x="366" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#DC2626" letter-spacing="0.8">CLOUD &amp; DEVOPS</text>
-    <text x="366" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="800" fill="#F8FAFC">Docker · K8s</text>
-    <text x="366" y="63" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#94A3B8">Terraform · CI/CD</text>
+    <text x="366" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#DC2626" letter-spacing="0.8">INFRASTRUCTURE</text>
+    <text x="366" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="800" fill="#F8FAFC">Cloud &amp; DevOps</text>
+    <text x="366" y="63" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#94A3B8">Containers · CI/CD</text>
 
     <rect x="528" y="0" width="164" height="74" rx="10" fill="#0A1222" stroke="#10B981" stroke-opacity="0.48" stroke-width="1.2"/>
     <text x="542" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#10B981" letter-spacing="0.8">CERTIFICATIONS</text>
-    <text x="542" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="800" fill="#F8FAFC">Oracle · 100x</text>
+    <text x="542" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="800" fill="#F8FAFC">Oracle · 100x</text>
     <text x="542" y="63" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#94A3B8">Agentic AI · DevOps</text>
   </g>
 </svg>

@@ -15,9 +15,9 @@ ROOT = Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "assets"
 
 ROLES = [
-    "AI & AGENTIC SYSTEMS ENGINEER",
-    "FULL-STACK SOFTWARE ENGINEER",
-    "CLOUD & DEVOPS SYSTEMS BUILDER",
+    "FULL-STACK & AGENTIC AI ENGINEER",
+    "DISTRIBUTED AI & CLOUD SYSTEMS",
+    "END-TO-END SOFTWARE ENGINEER",
 ]
 
 THEMES: Dict[str, Dict[str, str]] = {
@@ -94,9 +94,9 @@ def build_roles_smil(t: Dict[str, str]) -> str:
     items = []
     dur_total = 9
     timelines = [
-        ("0;0.30;0.333;0.967;1", "1;1;0;0;1", "1"),
-        ("0;0.30;0.333;0.633;0.667;1", "0;0;1;1;0;0", "0"),
-        ("0;0.633;0.667;0.967;1", "0;0;1;1;0", "0"),
+        ("0;0.333;0.667", "1;0;0", "1"),
+        ("0;0.333;0.667", "0;1;0", "0"),
+        ("0;0.333;0.667", "0;0;1", "0"),
     ]
     for idx, role in enumerate(ROLES):
         kt, vals, init_op = timelines[idx]
@@ -104,7 +104,7 @@ def build_roles_smil(t: Dict[str, str]) -> str:
             f'<text x="352" y="152" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" '
             f'font-size="14.5" font-weight="700" fill="{t["cyan"]}" letter-spacing="1.2" opacity="{init_op}">'
             f'{html.escape(role)}'
-            f'<animate attributeName="opacity" keyTimes="{kt}" values="{vals}" dur="{dur_total}s" repeatCount="indefinite"/>'
+            f'<animate attributeName="opacity" calcMode="discrete" keyTimes="{kt}" values="{vals}" dur="{dur_total}s" repeatCount="indefinite"/>'
             f'</text>'
         )
     return "\n    ".join(items)
@@ -311,29 +311,29 @@ def render_hero(mode: str) -> str:
   {roles_svg}
 
   <!-- Engineering Mission & Quick Stack Summary -->
-  <text x="352" y="177" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="{t['textBody']}">Autonomous AI Agents · Event-Driven RAG · Multimodal Voice AI · Full-Stack Web</text>
-  <text x="352" y="199" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.8" fill="{t['textMuted']}">Python · TypeScript · C++ · React 19 · Next.js · FastAPI · PostgreSQL · Qdrant · Docker · K8s</text>
+  <text x="352" y="177" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="{t['textBody']}">Full-Stack Engineering · Agentic AI Systems · Multimodal Voice AI · Cloud &amp; DevOps</text>
+  <text x="352" y="199" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.8" fill="{t['textMuted']}">Python · TypeScript · C++ · Distributed Systems · RAG Pipelines · Cloud Infrastructure</text>
 
-  <!-- Bottom 4 Stark Spec Modules (Zero Weak Metrics — 100% Real Engineering Firepower) -->
+  <!-- Bottom 4 Stark Spec Modules (Zero Weak Metrics — Broad Engineering Domains) -->
   <g transform="translate(352, 220)">
     <rect x="0" y="0" width="164" height="74" rx="10" fill="{t['cardBg']}" stroke="{t['cyan']}" stroke-opacity="0.45" stroke-width="1.2"/>
-    <text x="14" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="{t['cyanSoft']}" letter-spacing="0.8">AGENTIC AI &amp; RAG</text>
-    <text x="14" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="800" fill="{t['titleMain']}">ReAct · MCP</text>
-    <text x="14" y="63" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="{t['textMuted']}">LangGraph · Qdrant</text>
+    <text x="14" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="{t['cyanSoft']}" letter-spacing="0.8">AI &amp; AGENTS</text>
+    <text x="14" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="800" fill="{t['titleMain']}">Agentic AI</text>
+    <text x="14" y="63" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="{t['textMuted']}">RAG · Multimodal AI</text>
 
     <rect x="176" y="0" width="164" height="74" rx="10" fill="{t['cardBg']}" stroke="{t['gold']}" stroke-opacity="0.52" stroke-width="1.2"/>
-    <text x="190" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="{t['gold']}" letter-spacing="0.8">FULL-STACK WEB</text>
-    <text x="190" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="800" fill="{t['titleMain']}">React 19 · API</text>
-    <text x="190" y="63" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="{t['textMuted']}">Next.js · FastAPI</text>
+    <text x="190" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="{t['gold']}" letter-spacing="0.8">FULL-STACK</text>
+    <text x="190" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="800" fill="{t['titleMain']}">Web &amp; Systems</text>
+    <text x="190" y="63" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="{t['textMuted']}">SaaS · Realtime APIs</text>
 
     <rect x="352" y="0" width="164" height="74" rx="10" fill="{t['cardBg']}" stroke="{t['crimson']}" stroke-opacity="0.52" stroke-width="1.2"/>
-    <text x="366" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="{t['crimson']}" letter-spacing="0.8">CLOUD &amp; DEVOPS</text>
-    <text x="366" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="800" fill="{t['titleMain']}">Docker · K8s</text>
-    <text x="366" y="63" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="{t['textMuted']}">Terraform · CI/CD</text>
+    <text x="366" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="{t['crimson']}" letter-spacing="0.8">INFRASTRUCTURE</text>
+    <text x="366" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="800" fill="{t['titleMain']}">Cloud &amp; DevOps</text>
+    <text x="366" y="63" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="{t['textMuted']}">Containers · CI/CD</text>
 
     <rect x="528" y="0" width="164" height="74" rx="10" fill="{t['cardBg']}" stroke="{t['emerald']}" stroke-opacity="0.48" stroke-width="1.2"/>
     <text x="542" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="{t['emerald']}" letter-spacing="0.8">CERTIFICATIONS</text>
-    <text x="542" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="800" fill="{t['titleMain']}">Oracle · 100x</text>
+    <text x="542" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="800" fill="{t['titleMain']}">Oracle · 100x</text>
     <text x="542" y="63" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="{t['textMuted']}">Agentic AI · DevOps</text>
   </g>
 </svg>
